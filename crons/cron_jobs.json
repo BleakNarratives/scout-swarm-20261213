@@ -1,0 +1,28 @@
+{
+  "note": "ZeroClaw cron design. All jobs local-log/draft-only in Phase 0/1. No external posting without approval.",
+  "jobs": [
+    {
+      "name": "scoutswarm-social-signals-6h",
+      "job_type": "agent",
+      "prompt": "Run: python3 ~/scout-swarm-20261213/scripts/social_signal_scraper.py \u2014 read-only HN/Reddit/RSS scrape into ~/scout-swarm-20261213/logs/. Do NOT post anywhere. Summarize top 5 signals in one line.",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 */6 * * *",
+        "tz": "America/Chicago"
+      },
+      "enabled": false,
+      "rationale": "Disabled until user approves enabling. Enable via cron_add/cron_update."
+    },
+    {
+      "name": "scoutswarm-weekly-inventory",
+      "job_type": "agent",
+      "prompt": "Re-run scout inventory scan (see ~/scout-swarm-20261213/inventory/) and diff hit counts vs last week. Local files only, no external send.",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * 1",
+        "tz": "America/Chicago"
+      },
+      "enabled": false
+    }
+  ]
+}

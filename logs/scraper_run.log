@@ -1,0 +1,24 @@
+rc=0
+STDOUT:
+{
+  "count": 50,
+  "errors": [
+    {
+      "source": "reddit",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Reuters World",
+      "error": "<urlopen error [Errno 7] No address associated with hostname>"
+    },
+    {
+      "source": "AP Top News",
+      "error": "<urlopen error [Errno 7] No address associated with hostname>"
+    }
+  ],
+  "json": "/data/data/com.termux/files/home/scout-swarm-20261213/logs/social_signals_20261213_192408.json",
+  "md": "/data/data/com.termux/files/home/scout-swarm-20261213/logs/social_signals_20261213_192408.md"
+}
+
+STDERR:
+

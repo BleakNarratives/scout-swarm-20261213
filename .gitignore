@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.db
+*.key
+*token*
+*secret*
+inventory/scout_snippets.json
+logs/*.json
+!logs/.gitkeep
