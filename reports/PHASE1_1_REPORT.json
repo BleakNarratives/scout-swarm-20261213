@@ -51,6 +51,12 @@
       "swarm_orchestration": 491,
       "market_simulation": 53,
       "passive_income_pipeline": 86
-    }
+    },
+    "git_add_rc": 0,
+    "git_add_force_rc": 0,
+    "git_commit": "rc=0 [main 6f22f35] Phase 1.1: robust Reddit/Lemmy fallback, HTML-block aware scraper, retag v2 word-boundary fixes\n 9 files changed, 2483 insertions(+), 2685 deletions(-)\n create mode 100644 logs/social_signals_20261213_194200.md\n create mode 100644 reports/PHASE1_1_REPORT.json\n create mode 100644 reports/PHASE1_1_REPORT.md\n create mode 100644 scripts/phase1_fix.py\n create mode 100644 scripts/probe_reddit.py\n ",
+    "git_push": "rc=0  To https://github.com/BleakNarratives/scout-swarm-20261213.git\n   d715194..6f22f35  main -> main\n",
+    "git_status_after": "",
+    "git_log": "6f22f35 Phase 1.1: robust Reddit/Lemmy fallback, HTML-block aware scraper, retag v2 word-boundary fixes\nd715194 Phase 1: fix Reddit endpoint, tag snippets by audience, enable 6h cron design\n71410b3 Cleanup: remove scratch scripts, add bootstrap report\n"
   }
 }
