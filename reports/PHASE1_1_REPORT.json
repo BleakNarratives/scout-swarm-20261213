@@ -1,0 +1,56 @@
+{
+  "steps": {
+    "scraper_rewrite": "ok: rss.reddit.com multi-sub, HTML-block aware, HTTPError-body parse, Lemmy fallback, Guardian/AlJazeera added",
+    "scraper_rc": 0,
+    "scraper_count": 90,
+    "scraper_errors": [
+      {
+        "source": "Reuters World",
+        "error": "<urlopen error [Errno 7] No address associated with hostname>"
+      },
+      {
+        "source": "AP Top News",
+        "error": "<urlopen error [Errno 7] No address associated with hostname>"
+      }
+    ],
+    "scraper_json": "/data/data/com.termux/files/home/scout-swarm-20261213/logs/social_signals_20261213_194200.json",
+    "by_source": {
+      "Hacker News (Algolia)": 20,
+      "Lemmy (fallback)": 20,
+      "BBC World": 10,
+      "NPR News": 10,
+      "Guardian World": 10,
+      "Al Jazeera": 10,
+      "HN frontpage (rss)": 10
+    },
+    "reddit_lemmy_items": 20,
+    "reddit_sample": [
+      "Anti Intelligence",
+      "Bombseller",
+      "An ethical dilemma",
+      "White supremacists protesting Indian immigration in Toronto"
+    ],
+    "tagged_total": 1111,
+    "audience_counts_v2": {
+      "portfolio_managers": 116,
+      "executives": 252,
+      "distributors": 74,
+      "angel_investors": 13,
+      "general_swarm_intel": 708
+    },
+    "audience_counts_v1": {
+      "portfolio_managers": 77,
+      "executives": 658,
+      "angel_investors": 79,
+      "distributors": 74,
+      "general_swarm_intel": 295
+    },
+    "capability_counts": {
+      "predictive_modeling": 102,
+      "scout_engine": 443,
+      "swarm_orchestration": 491,
+      "market_simulation": 53,
+      "passive_income_pipeline": 86
+    }
+  }
+}
