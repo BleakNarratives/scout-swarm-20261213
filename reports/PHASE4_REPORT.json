@@ -180,6 +180,32 @@
     },
     "first_send": "/data/data/com.termux/files/home/scout-swarm-20261213/reports/first_send",
     "first_send_recommendation": "HN Show post first, then PM email",
-    "roadmap_updated": true
+    "roadmap_updated": true,
+    "git_add_rc": 0,
+    "git_add_force_rc": 0,
+    "git_commit": "rc=0 ty audit, publish-candidate scan, first-send pack (HN-first)\n 12 files changed, 960 insertions(+), 2 deletions(-)\n create mode 100644 reports/PHASE4_REPORT.json\n create mode 100644 reports/PHASE4_REPORT.md\n create mode 100644 reports/backtest_audit.json\n create mode 100644 reports/backtest_audit.md\n create mode 100644 reports/first_send/README.md\n create mode 100644 reports/first_send/email_to_pm.txt\n create mode 100644 reports/first_send/hn_show_post.txt\n create mode 100644 reports/publish_candidates.json\n create mode 100644 reports/publish_candidates.md\n create mode 100644 scripts/phase4.py\n ",
+    "git_push": "rc=0  To https://github.com/BleakNarratives/scout-swarm-20261213.git\n   8d60930..1c0481b  main -> main\n",
+    "git_status_after": "",
+    "git_log": "1c0481b Phase 4: signal-quality audit, publish-candidate scan, first-send pack (HN-first)\n8d60930 Phase 3: polished draft packs, BleakNarratives cross-reference, PAAS feature-store adapter\n07b386e Phase 2: audience draft packs (human-review), ChronoScouts adapter preview, roadmap update\n",
+    "correction": {
+      "half_life_days": 3.0,
+      "note": "72 hours, not days; all signals STALE",
+      "rightness_counts": {
+        "STALE": 21
+      },
+      "top_effective": {
+        "ticker": "MODEXUS SOLUTIONS, INC.",
+        "severity": "WARNING",
+        "confidence": 0.75,
+        "timestamp": "2026-12-09T09:17:00-05:00",
+        "age_days": 4.54,
+        "decay": 0.35,
+        "effective_score": 0.2625,
+        "rightness": "STALE",
+        "signals": [
+          "Item 5.02: executive / director departure"
+        ]
+      }
+    }
   }
 }

@@ -4,7 +4,7 @@ Hi [FIRST_NAME],
 
 Sharing a small prototype: 1,111 scout/market/swarm assets inventoried and tagged by audience (portfolio managers, executives, angels, distributors), with a read-only 6h signal scraper and a market-signal adapter for simulation experiments.
 
-Current signal audit: 21 live signals scored by confidence x decay — top: MODEXUS SOLUTIONS, INC. (0.7179). No advice, no return claims; just telemetry/schema for your own evaluation.
+Current signal audit: 21 signals scored by confidence x decay (72h half-life) — all currently stale pending a fresh poll; top effective 0.2625 (MODEXUS SOLUTIONS, INC.). No advice, no return claims; just telemetry/schema for your own evaluation.
 
 Repo: https://github.com/BleakNarratives/scout-swarm-20261213
 

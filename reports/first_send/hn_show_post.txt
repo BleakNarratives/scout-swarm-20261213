@@ -4,7 +4,7 @@ Show HN: Local scout-swarm that tags 1,111 intel assets by audience (read-only)
 BODY:
 I inventoried 1,111 scout/market/swarm assets across six local roots and built a small read-only pipeline around them: a 6h local signal scraper (HN, Reddit/RSS, Lemmy fallback), word-boundary audience tagging, and a ChronoScouts-format adapter for predictive-modeling experiments.
 
-Honest status: prototype. The signal side is a freshness/decay audit over 21 live 8-K signals (top effective score 0.7179 for MODEXUS SOLUTIONS, INC.) — no price data locally, so no return claims. Everything is local-first: no auto-posting, drafts are human-reviewed.
+Honest status: prototype. The signal side is a freshness/decay audit over 21 live 8-K signals — using ChronoScouts' own 72-hour half-life, all 21 are currently STALE (ages ~4.5-5.2 days; top effective score 0.2625 for MODEXUS SOLUTIONS, INC.). No price data locally, so no return claims. Everything is local-first: no auto-posting, drafts are human-reviewed.
 
 Repo: https://github.com/BleakNarratives/scout-swarm-20261213
 

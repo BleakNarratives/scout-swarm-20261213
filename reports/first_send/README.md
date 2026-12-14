@@ -7,7 +7,7 @@
 - `email_to_pm.txt` — replace `[FIRST_NAME]` / `[YOUR_NAME]`
 
 ## Pre-flight (required)
-- [ ] Read the post out loud; confirm every number (1,111 assets, 21 signals, 0.7179)
+- [ ] Read the post out loud; confirm every number (1,111 assets, 21 signals, corrected effective scores in reports/backtest_audit.md)
 - [ ] Confirm repo is public and README matches reality
 - [ ] No local/private paths in the text (checked: only the public repo URL)
 - [ ] You post/send manually — nothing here auto-sends

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-14T03:19:59.712166+00:00",
-  "half_life_days": 72.0,
-  "half_life_source": "parsed from decay_engine.py",
-  "decay_engine_head": "#!/usr/bin/env python3\n\"\"\"\ndecay_engine.py \u2014 ChronoScouts Temporal Decay Engine\nFormula: S_decayed = S_base * e^(-lambda * t_hours)\n\"\"\"\n\nimport math, os, sqlite3, time\n\nDB_PATH = \"scout_rag_store.db\"\nHALF_LIFE_HOURS = 72.0\nLAMBDA = math.log(2) / HALF_LIFE_HOURS\n\ndef apply_temporal_decay():\n    if not os.path.exists(DB_PATH):\n        print(f\"[!] Database {DB_PATH} not found. Run scout_runner.py first.\")\n        return\n\n    conn = sqlite3.connect(DB_PATH)\n    cur = conn.cursor()\n    cur.execute(\"SELECT id, domain, title, content, scraped_at FROM scraped_knowledge\")\n    rows = cur.fetchall()\n    now = time.time()\n\n    print(f\"[*] Applying ChronoScouts Decay Filter to {len(rows)} signals...\")\n    for r in rows:\n        sig_id, domain, title, content, scraped_at = r\n        age_hours = (now - scraped_at) / 3600.0\n        base_confidence = 0.85\n        decayed_conf = base_confidence * math.exp(-LAMBDA * age_hours)\n        print(f\"  \u2022 [{domain}] Age: {round(age_hours, 2)}h | Decayed Confidence: {round(decayed_conf, 2)}\")\n    \n    conn.close()\n\nif __name__ == \"__main__\":\n    apply_temporal_decay()\n",
+  "generated": "2026-12-14T03:20:27.890221+00:00",
+  "corrected": true,
+  "half_life_days": 3.0,
+  "half_life_source": "decay_engine.py HALF_LIFE_HOURS=72.0",
   "signals": [
     {
       "ticker": "MODEXUS SOLUTIONS, INC.",
@@ -10,9 +10,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-09T09:17:00-05:00",
       "age_days": 4.54,
-      "decay": 0.9572,
-      "effective_score": 0.7179,
-      "rightness": "WATCH",
+      "decay": 0.35,
+      "effective_score": 0.2625,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -23,9 +23,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-09T09:05:00-05:00",
       "age_days": 4.55,
-      "decay": 0.9571,
-      "effective_score": 0.7178,
-      "rightness": "WATCH",
+      "decay": 0.3493,
+      "effective_score": 0.262,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -36,9 +36,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-09T09:00:32-05:00",
       "age_days": 4.56,
-      "decay": 0.9571,
-      "effective_score": 0.7178,
-      "rightness": "WATCH",
+      "decay": 0.349,
+      "effective_score": 0.2618,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -49,9 +49,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-09T08:57:25-05:00",
       "age_days": 4.56,
-      "decay": 0.9571,
-      "effective_score": 0.7178,
-      "rightness": "WATCH",
+      "decay": 0.3489,
+      "effective_score": 0.2617,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -62,9 +62,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-09T08:30:39-05:00",
       "age_days": 4.58,
-      "decay": 0.9569,
-      "effective_score": 0.7177,
-      "rightness": "WATCH",
+      "decay": 0.3474,
+      "effective_score": 0.2605,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -75,9 +75,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-09T08:00:28-05:00",
       "age_days": 4.6,
-      "decay": 0.9567,
-      "effective_score": 0.7175,
-      "rightness": "WATCH",
+      "decay": 0.3457,
+      "effective_score": 0.2593,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -88,9 +88,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-09T08:00:16-05:00",
       "age_days": 4.6,
-      "decay": 0.9567,
-      "effective_score": 0.7175,
-      "rightness": "WATCH",
+      "decay": 0.3457,
+      "effective_score": 0.2593,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -101,9 +101,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-09T07:30:30-05:00",
       "age_days": 4.62,
-      "decay": 0.9565,
-      "effective_score": 0.7174,
-      "rightness": "WATCH",
+      "decay": 0.344,
+      "effective_score": 0.258,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -114,9 +114,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-09T07:30:22-05:00",
       "age_days": 4.62,
-      "decay": 0.9565,
-      "effective_score": 0.7174,
-      "rightness": "WATCH",
+      "decay": 0.344,
+      "effective_score": 0.258,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -127,9 +127,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-09T07:01:13-05:00",
       "age_days": 4.64,
-      "decay": 0.9563,
-      "effective_score": 0.7172,
-      "rightness": "WATCH",
+      "decay": 0.3424,
+      "effective_score": 0.2568,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -140,9 +140,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-09T06:12:46-05:00",
       "age_days": 4.67,
-      "decay": 0.956,
-      "effective_score": 0.717,
-      "rightness": "WATCH",
+      "decay": 0.3398,
+      "effective_score": 0.2548,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -153,9 +153,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-08T21:14:03-05:00",
       "age_days": 5.05,
-      "decay": 0.9526,
-      "effective_score": 0.7144,
-      "rightness": "WATCH",
+      "decay": 0.3116,
+      "effective_score": 0.2337,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -166,9 +166,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-08T18:08:37-05:00",
       "age_days": 5.17,
-      "decay": 0.9514,
-      "effective_score": 0.7136,
-      "rightness": "WATCH",
+      "decay": 0.3025,
+      "effective_score": 0.2269,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -179,9 +179,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-08T17:29:11-05:00",
       "age_days": 5.2,
-      "decay": 0.9512,
-      "effective_score": 0.7134,
-      "rightness": "WATCH",
+      "decay": 0.3006,
+      "effective_score": 0.2254,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -192,9 +192,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-08T17:27:14-05:00",
       "age_days": 5.2,
-      "decay": 0.9511,
-      "effective_score": 0.7134,
-      "rightness": "WATCH",
+      "decay": 0.3005,
+      "effective_score": 0.2254,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -205,9 +205,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-08T17:24:00-05:00",
       "age_days": 5.21,
-      "decay": 0.9511,
-      "effective_score": 0.7133,
-      "rightness": "WATCH",
+      "decay": 0.3003,
+      "effective_score": 0.2253,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -218,9 +218,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-08T17:19:30-05:00",
       "age_days": 5.21,
-      "decay": 0.9511,
-      "effective_score": 0.7133,
-      "rightness": "WATCH",
+      "decay": 0.3001,
+      "effective_score": 0.2251,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -231,9 +231,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-08T17:14:40-05:00",
       "age_days": 5.21,
-      "decay": 0.9511,
-      "effective_score": 0.7133,
-      "rightness": "WATCH",
+      "decay": 0.2999,
+      "effective_score": 0.2249,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -244,9 +244,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-08T17:00:14-05:00",
       "age_days": 5.22,
-      "decay": 0.951,
-      "effective_score": 0.7132,
-      "rightness": "WATCH",
+      "decay": 0.2992,
+      "effective_score": 0.2244,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -257,9 +257,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-08T16:51:55-05:00",
       "age_days": 5.23,
-      "decay": 0.9509,
-      "effective_score": 0.7132,
-      "rightness": "WATCH",
+      "decay": 0.2988,
+      "effective_score": 0.2241,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -270,9 +270,9 @@
       "confidence": 0.75,
       "timestamp": "2026-12-08T16:38:52-05:00",
       "age_days": 5.24,
-      "decay": 0.9508,
-      "effective_score": 0.7131,
-      "rightness": "WATCH",
+      "decay": 0.2982,
+      "effective_score": 0.2236,
+      "rightness": "STALE",
       "signals": [
         "Item 5.02: executive / director departure"
       ]
@@ -284,7 +284,7 @@
       "WARNING": 21
     },
     "rightness_counts": {
-      "WATCH": 21
+      "STALE": 21
     },
     "age_days_min": 4.54,
     "age_days_max": 5.24,
@@ -294,6 +294,6 @@
         21
       ]
     ],
-    "label": "SIGNAL-QUALITY AUDIT (no local price series -> no P&L/edge claim). Effective score = confidence x exp decay (half-life above), PAAS rightness threshold 0.8."
+    "label": "SIGNAL-QUALITY AUDIT (no local price series -> no P&L/edge claim). Effective = confidence x decay, half-life 72h=3d from decay_engine.py, PAAS threshold 0.8."
   }
 }
