@@ -16,11 +16,16 @@
 ## Phase 2 — Predictive models / PaaS feed
 - [x] ChronoScouts adapter built (`integrations/`, merged preview only — original fixture untouched)
 - [x] PAAS feature-store adapter + feed built (`integrations/paas_adapter.py`, `paas_feature_store.csv/jsonl`)
-- [ ] Backtest vs historical 8-K events; kill signals with no edge
+- [x] Signal-quality audit vs 8-K fixture (`reports/backtest_audit.md`) — decay/confidence audit; true P&L edge test still needs a price series
 
 ## Phase 3 — Social amplification (GATED, your explicit approval per channel)
 - [x] Draft posts locally (`reports/drafts/`, human-review only, no auto-post)
 - [ ] HN/Reddit auto-post only after approval workflow + credentials in vault (`~/.vault`), never plaintext
+
+## Phase 4 — 2026-12-14 ✅
+- [x] Signal-quality audit (`reports/backtest_audit.md`)
+- [x] Publish-candidate secrets/PII scan (`reports/publish_candidates.md`) — nothing published
+- [x] First-send pack (`reports/first_send/`, HN-first recommendation, manual only)
 
 ## Risks / caveats
 - Iteration cap 25: prefer one-shot scripts (`scripts/`, `shell/`).

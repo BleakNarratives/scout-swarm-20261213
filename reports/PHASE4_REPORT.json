@@ -1,0 +1,185 @@
+{
+  "steps": {
+    "decay_engine_head": "#!/usr/bin/env python3\n\"\"\"\ndecay_engine.py \u2014 ChronoScouts Temporal Decay Engine\nFormula: S_decayed = S_base * e^(-lambda * t_hours)\n\"\"\"\n\nimport math, os, sqlite3, time\n\nDB_PATH = \"scout_rag_store.db\"\nHALF_LIFE_HOURS = 72.0\nLAMBDA = math.log(2) / HALF_LIFE_HOURS\n\ndef apply_temporal_decay():\n    if not os.path.exists(DB_PATH):\n        print(f\"[!] Database {DB_PATH} not found. Run scout_runner.py first.\")\n        return\n\n    conn = sqlite3.connect(DB_PATH)\n    cur = conn.cursor()\n    cur.execute(\"SELECT id, domain, title, content, scraped_at FROM scraped_knowledge\")\n    rows = cur.fetchall()\n    now = time.time()\n\n    print(f\"[*] Applying ChronoScouts Decay Filter to {len(rows)} signals...\")\n    for r in rows:\n        sig_id, domain, title, content, scraped_at = r\n        age_hours = (now - scraped_at) / 3600.0\n        base_confidence = 0.85\n        decayed_conf = base_confidence * math.exp(-LAMBDA * age_hours)\n        print(f\"  \u2022 [{domain}] Age: {round(age_hours, 2)}h | Decayed Confidence: {round(decayed_conf, 2)}\")\n    \n    conn.close()\n\nif __name__ == \"__main__\":\n    apply_temporal_decay()\n",
+    "half_life_days_used": 72.0,
+    "half_life_source": "parsed from decay_engine.py",
+    "backtest": {
+      "n_signals": 21,
+      "severity_counts": {
+        "WARNING": 21
+      },
+      "rightness_counts": {
+        "WATCH": 21
+      },
+      "age_days_min": 4.54,
+      "age_days_max": 5.24,
+      "top_flags": [
+        [
+          "Item 5.02: executive / director departure",
+          21
+        ]
+      ],
+      "label": "SIGNAL-QUALITY AUDIT (no local price series -> no P&L/edge claim). Effective score = confidence x exp decay (half-life above), PAAS rightness threshold 0.8."
+    },
+    "backtest_top5": [
+      {
+        "ticker": "MODEXUS SOLUTIONS, INC.",
+        "severity": "WARNING",
+        "confidence": 0.75,
+        "timestamp": "2026-12-09T09:17:00-05:00",
+        "age_days": 4.54,
+        "decay": 0.9572,
+        "effective_score": 0.7179,
+        "rightness": "WATCH",
+        "signals": [
+          "Item 5.02: executive / director departure"
+        ]
+      },
+      {
+        "ticker": "8-K/A - FEDERAL HOME LOAN BANK OF BO",
+        "severity": "WARNING",
+        "confidence": 0.75,
+        "timestamp": "2026-12-09T09:05:00-05:00",
+        "age_days": 4.55,
+        "decay": 0.9571,
+        "effective_score": 0.7178,
+        "rightness": "WATCH",
+        "signals": [
+          "Item 5.02: executive / director departure"
+        ]
+      },
+      {
+        "ticker": "RAVE RESTAURANT GROUP, INC.",
+        "severity": "WARNING",
+        "confidence": 0.75,
+        "timestamp": "2026-12-09T09:00:32-05:00",
+        "age_days": 4.56,
+        "decay": 0.9571,
+        "effective_score": 0.7178,
+        "rightness": "WATCH",
+        "signals": [
+          "Item 5.02: executive / director departure"
+        ]
+      },
+      {
+        "ticker": "FEDERAL HOME LOAN BANK OF BOSTON",
+        "severity": "WARNING",
+        "confidence": 0.75,
+        "timestamp": "2026-12-09T08:57:25-05:00",
+        "age_days": 4.56,
+        "decay": 0.9571,
+        "effective_score": 0.7178,
+        "rightness": "WATCH",
+        "signals": [
+          "Item 5.02: executive / director departure"
+        ]
+      },
+      {
+        "ticker": "FARADAY FUTURE INTELLIGENT ELECTRIC ",
+        "severity": "WARNING",
+        "confidence": 0.75,
+        "timestamp": "2026-12-09T08:30:39-05:00",
+        "age_days": 4.58,
+        "decay": 0.9569,
+        "effective_score": 0.7177,
+        "rightness": "WATCH",
+        "signals": [
+          "Item 5.02: executive / director departure"
+        ]
+      }
+    ],
+    "backtest_bottom5": [
+      {
+        "ticker": "TETRA TECHNOLOGIES INC",
+        "severity": "WARNING",
+        "confidence": 0.75,
+        "timestamp": "2026-12-08T17:19:30-05:00",
+        "age_days": 5.21,
+        "decay": 0.9511,
+        "effective_score": 0.7133,
+        "rightness": "WATCH",
+        "signals": [
+          "Item 5.02: executive / director departure"
+        ]
+      },
+      {
+        "ticker": "BOWEN ACQUISITION CORP",
+        "severity": "WARNING",
+        "confidence": 0.75,
+        "timestamp": "2026-12-08T17:14:40-05:00",
+        "age_days": 5.21,
+        "decay": 0.9511,
+        "effective_score": 0.7133,
+        "rightness": "WATCH",
+        "signals": [
+          "Item 5.02: executive / director departure"
+        ]
+      },
+      {
+        "ticker": "INTELLIGENT BIO SOLUTIONS INC.",
+        "severity": "WARNING",
+        "confidence": 0.75,
+        "timestamp": "2026-12-08T17:00:14-05:00",
+        "age_days": 5.22,
+        "decay": 0.951,
+        "effective_score": 0.7132,
+        "rightness": "WATCH",
+        "signals": [
+          "Item 5.02: executive / director departure"
+        ]
+      },
+      {
+        "ticker": "8-K/A - FIRST MERCHANTS CORP",
+        "severity": "WARNING",
+        "confidence": 0.75,
+        "timestamp": "2026-12-08T16:51:55-05:00",
+        "age_days": 5.23,
+        "decay": 0.9509,
+        "effective_score": 0.7132,
+        "rightness": "WATCH",
+        "signals": [
+          "Item 5.02: executive / director departure"
+        ]
+      },
+      {
+        "ticker": "META PLATFORMS, INC.",
+        "severity": "WARNING",
+        "confidence": 0.75,
+        "timestamp": "2026-12-08T16:38:52-05:00",
+        "age_days": 5.24,
+        "decay": 0.9508,
+        "effective_score": 0.7131,
+        "rightness": "WATCH",
+        "signals": [
+          "Item 5.02: executive / director departure"
+        ]
+      }
+    ],
+    "publish_scans": {
+      "Pitch-Scouting-Reports": {
+        "exists": true,
+        "files": 10,
+        "bytes": 21527,
+        "hit_types": {},
+        "truncated": false
+      },
+      "project_incubator": {
+        "exists": true,
+        "files": 6,
+        "bytes": 3668,
+        "hit_types": {},
+        "truncated": false
+      },
+      "simulation_foundry": {
+        "exists": true,
+        "files": 1,
+        "bytes": 597,
+        "hit_types": {},
+        "truncated": false
+      }
+    },
+    "first_send": "/data/data/com.termux/files/home/scout-swarm-20261213/reports/first_send",
+    "first_send_recommendation": "HN Show post first, then PM email",
+    "roadmap_updated": true
+  }
+}
