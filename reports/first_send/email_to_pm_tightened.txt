@@ -1,0 +1,13 @@
+Subject: ScoutSwarm sample — audience-tagged intel pipeline (prototype)
+
+Hi [FIRST_NAME],
+
+Quick prototype share: 1,111 scout/market/swarm assets inventoried and tagged by audience, with a read-only 6h signal scraper and a market-simulation feature-store adapter.
+
+Signal side (ChronoScouts, SEC 8-K distress flags, 72h decay): fresh poll today returned 38 signals — {'WATCH': 13, 'STALE': 25}. Top effective score: 0.5348 (BRAND ENGAGEMENT NETWORK INC.). No advice, no return claims; telemetry/schema for your own evaluation.
+
+Repo: https://github.com/BleakNarratives/scout-swarm-20261213
+
+Open to sending the sample pack if useful.
+
+— [YOUR_NAME]

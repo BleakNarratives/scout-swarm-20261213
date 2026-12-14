@@ -1,0 +1,99 @@
+{
+  "steps": {
+    "fixture_live_sha": "94a01b1d2cbde909",
+    "fixture_post_sha": "94a01b1d2cbde909",
+    "fixture_pre_exists": true,
+    "fixture_count": 38,
+    "audit_existing": {
+      "n": 38,
+      "rightness": {
+        "WATCH": 13,
+        "STALE": 25
+      },
+      "severity": {
+        "CRITICAL": 13,
+        "WARNING": 25
+      },
+      "top": {
+        "ticker": "BRAND ENGAGEMENT NETWORK INC.",
+        "severity": "CRITICAL",
+        "confidence": 0.89,
+        "timestamp": "2026-12-11T17:30:52-05:00",
+        "age_days": 2.204,
+        "decay": 0.601,
+        "effective_score": 0.5348,
+        "rightness": "WATCH",
+        "signals": [
+          "Item 3.01: exchange delisting notice"
+        ]
+      }
+    },
+    "audit_regenerated": false,
+    "chronoscouts": {
+      "gitignore_head": "(none)",
+      "fixture_tracked": true,
+      "fixture_check_ignore": "",
+      "fixture_status_porcelain": "",
+      "status_short_before": "M run_chronoscouts.sh\n?? adapters/\n?? cron.log\n?? fixtures/audience_signals.json\n?? run_chronoscouts.sh.bak\n?? run_chronoscouts.sh.pre_path.bak",
+      "commit": "SKIPPED: fixture tracked but clean (already committed)",
+      "status_short_after": "M run_chronoscouts.sh\n?? adapters/\n?? cron.log\n?? fixtures/audience_signals.json\n?? run_chronoscouts.sh.bak\n?? run_chronoscouts.sh.pre_path.bak",
+      "log": "d68cb90 Refresh 8-K fixture 2026-12-14 (edgar_poller live poll)\n2611f6a chore(telemetry): automated ChronoScouts digest refresh [2026-12-09T14:34Z]\n7bd7857 chore(telemetry): automated ChronoScouts digest refresh [2026-12-04T01:31Z]"
+    },
+    "first_send_files": {
+      "hn_show_post_tightened.txt": {
+        "exists": true,
+        "bytes": 1072
+      },
+      "email_to_pm_tightened.txt": {
+        "exists": true,
+        "bytes": 655
+      },
+      "REVIEW.md": {
+        "exists": true,
+        "bytes": 1504
+      },
+      "hn_show_post.txt": {
+        "exists": true,
+        "bytes": 890
+      },
+      "email_to_pm.txt": {
+        "exists": true,
+        "bytes": 705
+      },
+      "README.md": {
+        "exists": true,
+        "bytes": 824
+      }
+    },
+    "first_send_regenerated": false,
+    "pitch_publish": {
+      "source": "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports",
+      "staging": "/data/data/com.termux/files/home/pitch-scouting-reports-publish",
+      "source_exists": true,
+      "repo_view_before_rc": 0,
+      "repo_view_before": "{\"isPrivate\":false,\"name\":\"Pitch-Scouting-Reports\",\"url\":\"https://github.com/BleakNarratives/Pitch-Scouting-Reports\"}",
+      "staging_copied": false,
+      "files": [
+        ".gitignore",
+        "CaseyOS_pitch.txt",
+        "Chew_Plumbing_pitch.txt",
+        "Countryside_Motors_pitch.txt",
+        "RCB_Bank_pitch.txt",
+        "README.md",
+        "Restaurant_General_pitch.txt",
+        "reports/Chew_Plumbing_pitch.txt",
+        "reports/Countryside_Motors_pitch.txt",
+        "reports/RCB_Bank_pitch.txt",
+        "reports/Restaurant_General_pitch.txt",
+        "reports/Rural_Revive_pitch.txt"
+      ],
+      "secret_hits": [],
+      "git_commit": "rc=0 [main bf647d6] Pitch-Scouting-Reports: sample outreach pitches (May 2026)\n 1 file changed, 2 insertions(+)",
+      "push": "rc=0 branch 'main' set up to track 'origin/main'.\nTo https://github.com/BleakNarratives/Pitch-Scouting-Reports.git\n   64bddbf..bf647d6  main -> main",
+      "repo_view_after": "{\"isPrivate\":false,\"name\":\"Pitch-Scouting-Reports\",\"url\":\"https://github.com/BleakNarratives/Pitch-Scouting-Reports\"}",
+      "staging_log": "bf647d6 Pitch-Scouting-Reports: sample outreach pitches (May 2026)\n64bddbf Pitch-Scouting-Reports: sample outreach pitches (May 2026)"
+    },
+    "roadmap_updated": true
+  },
+  "generated": "2026-12-14T03:26:30.204719+00:00"
+}

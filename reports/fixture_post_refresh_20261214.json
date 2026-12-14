@@ -1,0 +1,423 @@
+[
+  {
+    "ticker": "BRAND ENGAGEMENT NETWORK INC.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1838163/000149315226056491/0001493152-26-056491-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T17:30:52-05:00"
+  },
+  {
+    "ticker": "8-K/A - BRAND ENGAGEMENT NETWORK INC",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1838163/000149315226056487/0001493152-26-056487-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T17:29:44-05:00"
+  },
+  {
+    "ticker": "CELULARITY INC",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1752828/000149315226056475/0001493152-26-056475-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T17:25:27-05:00"
+  },
+  {
+    "ticker": "AYTU BIOPHARMA, INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1385818/000143774926039538/0001437749-26-039538-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T17:24:54-05:00"
+  },
+  {
+    "ticker": "INVESTAR HOLDING CORP",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1602658/000143774926039537/0001437749-26-039537-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T17:24:50-05:00"
+  },
+  {
+    "ticker": "FIRST WATCH RESTAURANT GROUP, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1789940/000178994026000106/0001789940-26-000106-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T17:21:31-05:00"
+  },
+  {
+    "ticker": "MY SIZE, INC.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1211805/000149315226056471/0001493152-26-056471-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T17:20:20-05:00"
+  },
+  {
+    "ticker": "BALDWIN INSURANCE GROUP, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1781755/000178175526000071/0001781755-26-000071-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T17:18:54-05:00"
+  },
+  {
+    "ticker": "ACTINIUM PHARMACEUTICALS, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1388320/000121390026128993/0001213900-26-128993-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T17:15:29-05:00"
+  },
+  {
+    "ticker": "KAIROS PHARMA, LTD.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1962011/000149315226056466/0001493152-26-056466-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T17:15:22-05:00"
+  },
+  {
+    "ticker": "VIVID SEATS INC.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/0001193125-26-494647-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T17:15:14-05:00"
+  },
+  {
+    "ticker": "NUBURU, INC.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1814215/000119312526494638/0001193125-26-494638-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T17:10:14-05:00"
+  },
+  {
+    "ticker": "ELAUWIT CONNECTION, INC.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice, Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/2063863/000110465926136599/0001104659-26-136599-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice",
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T17:09:38-05:00"
+  },
+  {
+    "ticker": "DECOY THERAPEUTICS INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 1.02: termination of material agreement (https://www.sec.gov/Archives/edgar/data/1615219/000119312526494629/0001193125-26-494629-index.htm)",
+    "signals": [
+      "Item 1.02: termination of material agreement"
+    ],
+    "confidence": 0.78,
+    "timestamp": "2026-12-11T17:06:06-05:00"
+  },
+  {
+    "ticker": "PALLADYNE AI CORP.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1826681/000119312526494608/0001193125-26-494608-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T17:02:22-05:00"
+  },
+  {
+    "ticker": "NORTH EUROPEAN OIL ROYALTY TRUST",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/72633/000114036126047854/0001140361-26-047854-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T17:02:03-05:00"
+  },
+  {
+    "ticker": "CIRCLE8 GROUP INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1605888/000121390026128979/0001213900-26-128979-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T17:01:42-05:00"
+  },
+  {
+    "ticker": "RXSIGHT, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1111485/000119312526494603/0001193125-26-494603-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T17:00:58-05:00"
+  },
+  {
+    "ticker": "OLENOX INDUSTRIES INC.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1023994/000121390026128974/0001213900-26-128974-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T17:00:15-05:00"
+  },
+  {
+    "ticker": "SOLID POWER, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1844862/000110465926136584/0001104659-26-136584-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:46:13-05:00"
+  },
+  {
+    "ticker": "CARETRUST REIT, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1590717/000114036126047847/0001140361-26-047847-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:39:56-05:00"
+  },
+  {
+    "ticker": "JOHNSON CONTROLS INTERNATIONAL PLC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/833444/000083344426000141/0000833444-26-000141-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:39:51-05:00"
+  },
+  {
+    "ticker": "KENNAMETAL INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/55242/000162828026078659/0001628280-26-078659-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:37:52-05:00"
+  },
+  {
+    "ticker": "CNA FINANCIAL CORP",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/21175/000002117526000065/0000021175-26-000065-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:36:17-05:00"
+  },
+  {
+    "ticker": "INTEGRA LIFESCIENCES HOLDINGS CORP",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/917520/000091752026000081/0000917520-26-000081-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:35:17-05:00"
+  },
+  {
+    "ticker": "PINNACLE WEST CAPITAL CORP",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/764622/000076462226000056/0000764622-26-000056-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:33:27-05:00"
+  },
+  {
+    "ticker": "INTERNATIONAL PAPER CO /NEW/",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 2.06: material asset impairment, Item 5.02: executive / director departure, asset impairment (https://www.sec.gov/Archives/edgar/data/51434/000162828026078650/0001628280-26-078650-index.htm)",
+    "signals": [
+      "Item 2.06: material asset impairment",
+      "Item 5.02: executive / director departure",
+      "asset impairment"
+    ],
+    "confidence": 0.82,
+    "timestamp": "2026-12-11T16:33:27-05:00"
+  },
+  {
+    "ticker": "ARIZONA PUBLIC SERVICE CO",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/7286/000076462226000056/0000764622-26-000056-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:33:27-05:00"
+  },
+  {
+    "ticker": "TEADS HOLDING CO.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1454938/000145493826000084/0001454938-26-000084-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T16:32:49-05:00"
+  },
+  {
+    "ticker": "SADOT GROUP INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1701756/000173112226001528/0001731122-26-001528-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:30:31-05:00"
+  },
+  {
+    "ticker": "BIOFRONTERA INC.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1858685/000149315226056426/0001493152-26-056426-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T16:30:18-05:00"
+  },
+  {
+    "ticker": "CALIDI BIOTHERAPEUTICS, INC.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1855485/000149315226056433/0001493152-26-056433-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T16:30:18-05:00"
+  },
+  {
+    "ticker": "IMUNON, INC.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/749647/000149315226056430/0001493152-26-056430-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-11T16:30:18-05:00"
+  },
+  {
+    "ticker": "KKR INFRASTRUCTURE CONGLOMERATE LLC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1948056/000194805626000094/0001948056-26-000094-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:23:51-05:00"
+  },
+  {
+    "ticker": "DTE ENERGY CO",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/936340/000093634026000184/0000936340-26-000184-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:16:08-05:00"
+  },
+  {
+    "ticker": "KODIAK SCIENCES INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1468748/000119312526494471/0001193125-26-494471-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:16:00-05:00"
+  },
+  {
+    "ticker": "8-K/A - NASDAQ, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1120193/000119312526494468/0001193125-26-494468-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:15:23-05:00"
+  },
+  {
+    "ticker": "TSCAN THERAPEUTICS, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1783328/000119312526494464/0001193125-26-494464-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-11T16:15:15-05:00"
+  }
+]

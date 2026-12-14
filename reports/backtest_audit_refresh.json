@@ -1,0 +1,554 @@
+{
+  "generated": "2026-12-14T03:24:39.945604+00:00",
+  "fixture_changed": false,
+  "old_sha": "94a01b1d2cbde909",
+  "new_sha": "94a01b1d2cbde909",
+  "half_life_days": 3.0,
+  "signals": [
+    {
+      "ticker": "BRAND ENGAGEMENT NETWORK INC.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T17:30:52-05:00",
+      "age_days": 2.204,
+      "decay": 0.601,
+      "effective_score": 0.5348,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "8-K/A - BRAND ENGAGEMENT NETWORK INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T17:29:44-05:00",
+      "age_days": 2.205,
+      "decay": 0.6008,
+      "effective_score": 0.5348,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "CELULARITY INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T17:25:27-05:00",
+      "age_days": 2.208,
+      "decay": 0.6004,
+      "effective_score": 0.5344,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "AYTU BIOPHARMA, INC",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T17:24:54-05:00",
+      "age_days": 2.208,
+      "decay": 0.6004,
+      "effective_score": 0.4503,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "INVESTAR HOLDING CORP",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T17:24:50-05:00",
+      "age_days": 2.208,
+      "decay": 0.6004,
+      "effective_score": 0.4503,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "FIRST WATCH RESTAURANT GROUP, INC.",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T17:21:31-05:00",
+      "age_days": 2.211,
+      "decay": 0.6001,
+      "effective_score": 0.45,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "MY SIZE, INC.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T17:20:20-05:00",
+      "age_days": 2.211,
+      "decay": 0.5999,
+      "effective_score": 0.5339,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "BALDWIN INSURANCE GROUP, INC.",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T17:18:54-05:00",
+      "age_days": 2.212,
+      "decay": 0.5998,
+      "effective_score": 0.4499,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "ACTINIUM PHARMACEUTICALS, INC.",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T17:15:29-05:00",
+      "age_days": 2.215,
+      "decay": 0.5995,
+      "effective_score": 0.4496,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "KAIROS PHARMA, LTD.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T17:15:22-05:00",
+      "age_days": 2.215,
+      "decay": 0.5995,
+      "effective_score": 0.5335,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "VIVID SEATS INC.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T17:15:14-05:00",
+      "age_days": 2.215,
+      "decay": 0.5994,
+      "effective_score": 0.5335,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "NUBURU, INC.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T17:10:14-05:00",
+      "age_days": 2.218,
+      "decay": 0.599,
+      "effective_score": 0.5331,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "ELAUWIT CONNECTION, INC.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T17:09:38-05:00",
+      "age_days": 2.219,
+      "decay": 0.5989,
+      "effective_score": 0.533,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice",
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "DECOY THERAPEUTICS INC.",
+      "severity": "WARNING",
+      "confidence": 0.78,
+      "timestamp": "2026-12-11T17:06:06-05:00",
+      "age_days": 2.221,
+      "decay": 0.5986,
+      "effective_score": 0.4669,
+      "rightness": "STALE",
+      "signals": [
+        "Item 1.02: termination of material agreement"
+      ]
+    },
+    {
+      "ticker": "PALLADYNE AI CORP.",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T17:02:22-05:00",
+      "age_days": 2.224,
+      "decay": 0.5982,
+      "effective_score": 0.4487,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "NORTH EUROPEAN OIL ROYALTY TRUST",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T17:02:03-05:00",
+      "age_days": 2.224,
+      "decay": 0.5982,
+      "effective_score": 0.4486,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "CIRCLE8 GROUP INC",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T17:01:42-05:00",
+      "age_days": 2.224,
+      "decay": 0.5981,
+      "effective_score": 0.4486,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "RXSIGHT, INC.",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T17:00:58-05:00",
+      "age_days": 2.225,
+      "decay": 0.5981,
+      "effective_score": 0.4486,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "OLENOX INDUSTRIES INC.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T17:00:15-05:00",
+      "age_days": 2.225,
+      "decay": 0.598,
+      "effective_score": 0.5322,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "SOLID POWER, INC.",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:46:13-05:00",
+      "age_days": 2.235,
+      "decay": 0.5967,
+      "effective_score": 0.4475,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "CARETRUST REIT, INC.",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:39:56-05:00",
+      "age_days": 2.239,
+      "decay": 0.5961,
+      "effective_score": 0.447,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "JOHNSON CONTROLS INTERNATIONAL PLC",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:39:51-05:00",
+      "age_days": 2.239,
+      "decay": 0.5961,
+      "effective_score": 0.447,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "KENNAMETAL INC",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:37:52-05:00",
+      "age_days": 2.241,
+      "decay": 0.5959,
+      "effective_score": 0.4469,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "CNA FINANCIAL CORP",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:36:17-05:00",
+      "age_days": 2.242,
+      "decay": 0.5957,
+      "effective_score": 0.4468,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "INTEGRA LIFESCIENCES HOLDINGS CORP",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:35:17-05:00",
+      "age_days": 2.243,
+      "decay": 0.5956,
+      "effective_score": 0.4467,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "PINNACLE WEST CAPITAL CORP",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:33:27-05:00",
+      "age_days": 2.244,
+      "decay": 0.5954,
+      "effective_score": 0.4466,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "INTERNATIONAL PAPER CO /NEW/",
+      "severity": "WARNING",
+      "confidence": 0.82,
+      "timestamp": "2026-12-11T16:33:27-05:00",
+      "age_days": 2.244,
+      "decay": 0.5954,
+      "effective_score": 0.4883,
+      "rightness": "STALE",
+      "signals": [
+        "Item 2.06: material asset impairment",
+        "Item 5.02: executive / director departure",
+        "asset impairment"
+      ]
+    },
+    {
+      "ticker": "ARIZONA PUBLIC SERVICE CO",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:33:27-05:00",
+      "age_days": 2.244,
+      "decay": 0.5954,
+      "effective_score": 0.4466,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "TEADS HOLDING CO.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T16:32:49-05:00",
+      "age_days": 2.244,
+      "decay": 0.5954,
+      "effective_score": 0.5299,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "SADOT GROUP INC.",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:30:31-05:00",
+      "age_days": 2.246,
+      "decay": 0.5952,
+      "effective_score": 0.4464,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "BIOFRONTERA INC.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T16:30:18-05:00",
+      "age_days": 2.246,
+      "decay": 0.5951,
+      "effective_score": 0.5297,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "CALIDI BIOTHERAPEUTICS, INC.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T16:30:18-05:00",
+      "age_days": 2.246,
+      "decay": 0.5951,
+      "effective_score": 0.5297,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "IMUNON, INC.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T16:30:18-05:00",
+      "age_days": 2.246,
+      "decay": 0.5951,
+      "effective_score": 0.5297,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    },
+    {
+      "ticker": "KKR INFRASTRUCTURE CONGLOMERATE LLC",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:23:51-05:00",
+      "age_days": 2.251,
+      "decay": 0.5945,
+      "effective_score": 0.4459,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "DTE ENERGY CO",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:16:08-05:00",
+      "age_days": 2.256,
+      "decay": 0.5938,
+      "effective_score": 0.4453,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "KODIAK SCIENCES INC.",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:16:00-05:00",
+      "age_days": 2.256,
+      "decay": 0.5938,
+      "effective_score": 0.4453,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "8-K/A - NASDAQ, INC.",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:15:23-05:00",
+      "age_days": 2.256,
+      "decay": 0.5937,
+      "effective_score": 0.4453,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    },
+    {
+      "ticker": "TSCAN THERAPEUTICS, INC.",
+      "severity": "WARNING",
+      "confidence": 0.75,
+      "timestamp": "2026-12-11T16:15:15-05:00",
+      "age_days": 2.257,
+      "decay": 0.5937,
+      "effective_score": 0.4453,
+      "rightness": "STALE",
+      "signals": [
+        "Item 5.02: executive / director departure"
+      ]
+    }
+  ],
+  "summary": {
+    "n": 38,
+    "rightness": {
+      "WATCH": 13,
+      "STALE": 25
+    },
+    "severity": {
+      "CRITICAL": 13,
+      "WARNING": 25
+    },
+    "age_min": 2.204,
+    "age_max": 2.257,
+    "top_flags": [
+      [
+        "Item 5.02: executive / director departure",
+        25
+      ],
+      [
+        "Item 3.01: exchange delisting notice",
+        13
+      ],
+      [
+        "Item 1.02: termination of material agreement",
+        1
+      ],
+      [
+        "Item 2.06: material asset impairment",
+        1
+      ],
+      [
+        "asset impairment",
+        1
+      ]
+    ],
+    "top": {
+      "ticker": "BRAND ENGAGEMENT NETWORK INC.",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "timestamp": "2026-12-11T17:30:52-05:00",
+      "age_days": 2.204,
+      "decay": 0.601,
+      "effective_score": 0.5348,
+      "rightness": "WATCH",
+      "signals": [
+        "Item 3.01: exchange delisting notice"
+      ]
+    }
+  }
+}

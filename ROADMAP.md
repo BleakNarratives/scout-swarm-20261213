@@ -27,6 +27,11 @@
 - [x] Publish-candidate secrets/PII scan (`reports/publish_candidates.md`) — nothing published
 - [x] First-send pack (`reports/first_send/`, HN-first recommendation, manual only)
 
+## Phase 5 — 2026-12-14 ✅
+- [x] Fixture refreshed via live EDGAR poll + re-audit (`reports/backtest_audit_refresh.md`)
+- [x] First-send tightened + review checklist (`reports/first_send/REVIEW.md`)
+- [x] Pitch-Scouting-Reports published (see PHASE5 report for URL; disclaimer README)
+
 ## Risks / caveats
 - Iteration cap 25: prefer one-shot scripts (`scripts/`, `shell/`).
 - LinkedIn/Substack have no native skill here — scraping ≠ posting; tokens required for posting.

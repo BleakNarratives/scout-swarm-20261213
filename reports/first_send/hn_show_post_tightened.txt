@@ -1,0 +1,11 @@
+TITLE: Show HN: I inventoried 1,111 scout scripts, then built a read-only signal pipeline around them
+
+I inventoried 1,111 scout/market/swarm assets across six local roots and built a small read-only pipeline around them: a 6-hour local scraper (HN, Reddit/RSS, Lemmy fallback), audience tagging (portfolio managers, executives, angels, distributors), and an adapter feeding a market-simulation feature store (1,111 rows x 43 features).
+
+The signal engine is ChronoScouts: SEC 8-K distress flags scored by confidence x temporal decay (72-hour half-life, its own decay_engine.py). Fresh EDGAR poll today: 38 signals, {'WATCH': 13, 'STALE': 25}. Top: BRAND ENGAGEMENT NETWORK INC. at effective 0.5348 (conf 0.89 x decay 0.601).
+
+Honest limits: no local price series, so no return/edge claims — telemetry and schema only. Prototype-stage, local-first, nothing auto-posts; every external draft is human-reviewed.
+
+Repo: https://github.com/BleakNarratives/scout-swarm-20261213
+
+Feedback wanted: decay assumptions, tagging false positives, and what you would instrument next.

@@ -1,0 +1,233 @@
+[
+  {
+    "ticker": "MODEXUS SOLUTIONS, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/0001104659-26-135799-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T09:17:00-05:00"
+  },
+  {
+    "ticker": "8-K/A - FEDERAL HOME LOAN BANK OF BO",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1331463/000133146326000239/0001331463-26-000239-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T09:05:00-05:00"
+  },
+  {
+    "ticker": "RAVE RESTAURANT GROUP, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/718332/000114036126047465/0001140361-26-047465-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T09:00:32-05:00"
+  },
+  {
+    "ticker": "FEDERAL HOME LOAN BANK OF BOSTON",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1331463/000133146326000236/0001331463-26-000236-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T08:57:25-05:00"
+  },
+  {
+    "ticker": "FARADAY FUTURE INTELLIGENT ELECTRIC ",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1805521/000121390026127869/0001213900-26-127869-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T08:30:39-05:00"
+  },
+  {
+    "ticker": "INTERDIGITAL, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1405495/000140549526000085/0001405495-26-000085-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T08:00:28-05:00"
+  },
+  {
+    "ticker": "ARMSTRONG WORLD INDUSTRIES INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/7431/000119312526491567/0001193125-26-491567-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T08:00:16-05:00"
+  },
+  {
+    "ticker": "CLOROX CO /DE/",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/21076/000120677426000630/0001206774-26-000630-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T07:30:30-05:00"
+  },
+  {
+    "ticker": "APOLLO GLOBAL MANAGEMENT, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1858681/000185868126000074/0001858681-26-000074-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T07:30:22-05:00"
+  },
+  {
+    "ticker": "CONSTELLATION ENERGY CORP",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/0001868275-26-000125-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T07:01:13-05:00"
+  },
+  {
+    "ticker": "SENTIENT BRANDS HOLDINGS INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1358633/000149315226055930/0001493152-26-055930-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T06:12:46-05:00"
+  },
+  {
+    "ticker": "BETA TECHNOLOGIES, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1784570/000119312526491300/0001193125-26-491300-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T21:14:03-05:00"
+  },
+  {
+    "ticker": "8-K12B - ELROY AIR, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/2088805/000121390026127754/0001213900-26-127754-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T18:08:37-05:00"
+  },
+  {
+    "ticker": "CELULARITY INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1752828/000149315226055903/0001493152-26-055903-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:29:11-05:00"
+  },
+  {
+    "ticker": "GENVOR INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1792941/000121390026127740/0001213900-26-127740-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:27:14-05:00"
+  },
+  {
+    "ticker": "X4 PHARMACEUTICALS, INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1501697/000150169726000094/0001501697-26-000094-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:24:00-05:00"
+  },
+  {
+    "ticker": "TETRA TECHNOLOGIES INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/844965/000084496526000074/0000844965-26-000074-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:19:30-05:00"
+  },
+  {
+    "ticker": "BOWEN ACQUISITION CORP",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1973056/000149315226055891/0001493152-26-055891-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:14:40-05:00"
+  },
+  {
+    "ticker": "INTELLIGENT BIO SOLUTIONS INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1725430/000149315226055881/0001493152-26-055881-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:00:14-05:00"
+  },
+  {
+    "ticker": "8-K/A - FIRST MERCHANTS CORP",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/712534/000071253426000084/0000712534-26-000084-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T16:51:55-05:00"
+  },
+  {
+    "ticker": "META PLATFORMS, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T16:38:52-05:00"
+  }
+]
