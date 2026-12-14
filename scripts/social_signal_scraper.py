@@ -5,7 +5,7 @@ Usage: python3 social_signal_scraper.py [--outdir DIR] [--hn-limit 20] [--reddit
 """
 import argparse, json, pathlib, datetime, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 
-UA = {"User-Agent": "scout-swarm-phase0/0.1 (local research; read-only)"}
+UA = {"User-Agent": "scout-swarm-phase0/0.1 by /u/BleakNarratives (local research; read-only)"}
 RSS_FEEDS = {
   "BBC World": "http://feeds.bbci.co.uk/news/world/rss.xml",
   "Reuters World": "https://feeds.reuters.com/Reuters/worldNews",
@@ -23,17 +23,44 @@ def hn(limit):
     data = json.loads(fetch(url))
     return [{"source":"Hacker News (Algolia)","title":h.get("title"),"url":h.get("url") or f"https://news.ycombinator.com/item?id={h.get('objectID')}","points":h.get("points"),"comments":h.get("num_comments"),"author":h.get("author")} for h in data.get("hits",[])]
 
-def reddit_rss(limit):
-    # .rss needs a UA; may 403 on some networks -> caller handles gracefully
-    raw = fetch("https://www.reddit.com/r/news/.rss")
-    root = ET.fromstring(raw)
-    ns = {"a":"http://www.w3.org/2005/Atom"}
-    out=[]
-    for e in root.findall("a:entry", ns)[:limit]:
-        out.append({"source":"Reddit r/news (RSS)","title":(e.findtext("a:title", default="", namespaces=ns) or "").strip(),
-                    "url": (e.find("a:link", ns).get("href") if e.find("a:link", ns) is not None else ""),
-                    "author": (e.findtext("a:author/a:name", default="", namespaces=ns) or "").strip()})
-    return out
+def reddit(limit):
+    urls = [
+        "https://www.reddit.com/r/news/.rss",
+        "https://old.reddit.com/r/news/.rss",
+        "https://www.reddit.com/r/news/top.json?limit=%d&raw_json=1" % limit,
+        "https://old.reddit.com/r/news/top.json?limit=%d&raw_json=1" % limit,
+    ]
+    last_err = None
+    for url in urls:
+        try:
+            raw = fetch(url)
+            text = raw[:200].decode("utf-8", "ignore").lstrip()
+            if text.startswith("{"):
+                data = json.loads(raw)
+                out = []
+                for ch in data.get("data", {}).get("children", [])[:limit]:
+                    d = ch.get("data", {})
+                    out.append({"source": "Reddit r/news (JSON)", "title": d.get("title"),
+                                "url": "https://www.reddit.com" + d.get("permalink", ""),
+                                "author": d.get("author"), "points": d.get("score")})
+                if out:
+                    return out
+            else:
+                root = ET.fromstring(raw)
+                ns = {"a": "http://www.w3.org/2005/Atom"}
+                out = []
+                for e in root.findall("a:entry", ns)[:limit]:
+                    link_el = e.find("a:link", ns)
+                    out.append({"source": "Reddit r/news (RSS)",
+                                "title": (e.findtext("a:title", default="", namespaces=ns) or "").strip(),
+                                "url": (link_el.get("href") if link_el is not None else ""),
+                                "author": (e.findtext("a:author/a:name", default="", namespaces=ns) or "").strip()})
+                if out:
+                    return out
+        except Exception as e:
+            last_err = e
+            continue
+    raise last_err or RuntimeError("reddit: all endpoints failed")
 
 def rss_feed(name, url, limit):
     root = ET.fromstring(fetch(url))
@@ -53,7 +80,7 @@ def main():
     outdir = pathlib.Path(a.outdir); outdir.mkdir(parents=True, exist_ok=True)
     now = datetime.datetime.now(datetime.timezone.utc).isoformat()
     results, errors = [], []
-    for label, fn in [("hn", lambda: hn(a.hn_limit)), ("reddit", lambda: reddit_rss(a.reddit_limit))]:
+    for label, fn in [("hn", lambda: hn(a.hn_limit)), ("reddit", lambda: reddit(a.reddit_limit))]:
         try: results += fn()
         except Exception as e: errors.append({"source":label,"error":str(e)[:300]})
     for name,url in RSS_FEEDS.items():

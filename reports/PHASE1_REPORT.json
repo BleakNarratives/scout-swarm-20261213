@@ -1,0 +1,44 @@
+{
+  "steps": {
+    "scraper_patch": "ok: multi-endpoint reddit() (www RSS -> old RSS -> www JSON -> old JSON), reddit-style UA",
+    "scraper_rc": 0,
+    "scraper_count": 40,
+    "scraper_errors": [
+      {
+        "source": "reddit",
+        "error": "not well-formed (invalid token): line 25, column 150"
+      },
+      {
+        "source": "Reuters World",
+        "error": "<urlopen error [Errno 7] No address associated with hostname>"
+      },
+      {
+        "source": "AP Top News",
+        "error": "<urlopen error [Errno 7] No address associated with hostname>"
+      },
+      {
+        "source": "HN frontpage (rss)",
+        "error": "<urlopen error timed out>"
+      }
+    ],
+    "scraper_json": "/data/data/com.termux/files/home/scout-swarm-20261213/logs/social_signals_20261213_193856.json",
+    "reddit_items": 0,
+    "reddit_sample": [],
+    "tagged_total": 1111,
+    "audience_counts": {
+      "portfolio_managers": 77,
+      "executives": 658,
+      "angel_investors": 79,
+      "distributors": 74,
+      "general_swarm_intel": 295
+    },
+    "capability_counts": {
+      "predictive_modeling": 102,
+      "scout_engine": 443,
+      "swarm_orchestration": 491,
+      "market_simulation": 53,
+      "passive_income_pipeline": 86
+    },
+    "cron_design_6h_enabled": true
+  }
+}
