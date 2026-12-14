@@ -1,0 +1,697 @@
+[
+  {
+    "ticker": "MODEXUS SOLUTIONS, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/0001104659-26-135799-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T09:17:00-05:00"
+  },
+  {
+    "ticker": "8-K/A - FEDERAL HOME LOAN BANK OF BO",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1331463/000133146326000239/0001331463-26-000239-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T09:05:00-05:00"
+  },
+  {
+    "ticker": "RAVE RESTAURANT GROUP, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/718332/000114036126047465/0001140361-26-047465-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T09:00:32-05:00"
+  },
+  {
+    "ticker": "FEDERAL HOME LOAN BANK OF BOSTON",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1331463/000133146326000236/0001331463-26-000236-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T08:57:25-05:00"
+  },
+  {
+    "ticker": "FARADAY FUTURE INTELLIGENT ELECTRIC ",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1805521/000121390026127869/0001213900-26-127869-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T08:30:39-05:00"
+  },
+  {
+    "ticker": "INTERDIGITAL, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1405495/000140549526000085/0001405495-26-000085-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T08:00:28-05:00"
+  },
+  {
+    "ticker": "ARMSTRONG WORLD INDUSTRIES INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/7431/000119312526491567/0001193125-26-491567-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T08:00:16-05:00"
+  },
+  {
+    "ticker": "CLOROX CO /DE/",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/21076/000120677426000630/0001206774-26-000630-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T07:30:30-05:00"
+  },
+  {
+    "ticker": "APOLLO GLOBAL MANAGEMENT, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1858681/000185868126000074/0001858681-26-000074-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T07:30:22-05:00"
+  },
+  {
+    "ticker": "CONSTELLATION ENERGY CORP",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/0001868275-26-000125-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T07:01:13-05:00"
+  },
+  {
+    "ticker": "SENTIENT BRANDS HOLDINGS INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1358633/000149315226055930/0001493152-26-055930-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-09T06:12:46-05:00"
+  },
+  {
+    "ticker": "BETA TECHNOLOGIES, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1784570/000119312526491300/0001193125-26-491300-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T21:14:03-05:00"
+  },
+  {
+    "ticker": "8-K12B - ELROY AIR, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/2088805/000121390026127754/0001213900-26-127754-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T18:08:37-05:00"
+  },
+  {
+    "ticker": "CELULARITY INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1752828/000149315226055903/0001493152-26-055903-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:29:11-05:00"
+  },
+  {
+    "ticker": "GENVOR INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1792941/000121390026127740/0001213900-26-127740-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:27:14-05:00"
+  },
+  {
+    "ticker": "X4 PHARMACEUTICALS, INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1501697/000150169726000094/0001501697-26-000094-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:24:00-05:00"
+  },
+  {
+    "ticker": "TETRA TECHNOLOGIES INC",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/844965/000084496526000074/0000844965-26-000074-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:19:30-05:00"
+  },
+  {
+    "ticker": "BOWEN ACQUISITION CORP",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1973056/000149315226055891/0001493152-26-055891-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:14:40-05:00"
+  },
+  {
+    "ticker": "INTELLIGENT BIO SOLUTIONS INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1725430/000149315226055881/0001493152-26-055881-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T17:00:14-05:00"
+  },
+  {
+    "ticker": "8-K/A - FIRST MERCHANTS CORP",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/712534/000071253426000084/0000712534-26-000084-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T16:51:55-05:00"
+  },
+  {
+    "ticker": "META PLATFORMS, INC.",
+    "scout_type": "distress",
+    "severity": "WARNING",
+    "summary": "Form 8-K flagged: Item 5.02: executive / director departure (https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948-index.htm)",
+    "signals": [
+      "Item 5.02: executive / director departure"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-08T16:38:52-05:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange} | score=4 | caps=predictive_modeling,market_simulation | /storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+    "signals": [
+      "predictive_modeling",
+      "market_simulation",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "chronoscouts | score=3 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts-v3/chronoscouts",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "market_signals.json | score=3 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts/fixtures/market_signals.json",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "run_chronoscouts.sh | score=3 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts/run_chronoscouts.sh",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "run_chronoscouts.sh.bak | score=3 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts/run_chronoscouts.sh.bak",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "run_chronoscouts.sh.pre_path.bak | score=3 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts/run_chronoscouts.sh.pre_path.bak",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "scout-oracle-navigator | score=2 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/.agents/skills/scout-oracle-navigator",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "ChronoScouts-v3 | score=2 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts-v3",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "market_prediction_engine.py | score=2 | caps=predictive_modeling,market_simulation | /data/data/com.termux/files/home/Gospel-A9-Whorl-Staging/Kindred_Core/market_prediction_engine.py",
+    "signals": [
+      "predictive_modeling",
+      "market_simulation",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "test_prediction.py | score=2 | caps=predictive_modeling | /data/data/com.termux/files/home/Gospel-A9-Whorl-Staging/Kindred_Core/test_prediction.py",
+    "signals": [
+      "predictive_modeling",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "business_scout.json | score=3 | caps=scout_engine | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/business_scout.json",
+    "signals": [
+      "scout_engine",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "capitulation_prediction_engine.json | score=3 | caps=predictive_modeling,market_simulation | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/capitulation_prediction_engine.json",
+    "signals": [
+      "predictive_modeling",
+      "market_simulation",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "market_scout.json | score=3 | caps=scout_engine | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/market_scout.json",
+    "signals": [
+      "scout_engine",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "passive_income_swarm.json | score=3 | caps=passive_income_pipeline,swarm_orchestration | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/passive_income_swarm.json",
+    "signals": [
+      "passive_income_pipeline",
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "predictive_market_scout.json | score=3 | caps=predictive_modeling,scout_engine | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/predictive_market_scout.json",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "swarm_token_economist.json | score=3 | caps=swarm_orchestration | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_quarantine/swarm_token_economist.json",
+    "signals": [
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "swarm_orchestrator.py | score=3 | caps=swarm_orchestration | /storage/ED7B-AD5A/root_2026/Android-Orchestration/swarm_orchestrator.py",
+    "signals": [
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "swarm-orchestrator | score=2 | caps=swarm_orchestration | /data/data/com.termux/files/home/.agents/swarm-orchestrator",
+    "signals": [
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "swarm-config.json | score=2 | caps=swarm_orchestration | /data/data/com.termux/files/home/.agents/swarm-orchestrator/orchestration/swarm-config.json",
+    "signals": [
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "swarm-orchestrator.skill | score=2 | caps=swarm_orchestration | /data/data/com.termux/files/home/swarm-orchestrator.skill",
+    "signals": [
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "Pitch-Scouting-Reports | score=4 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports",
+    "signals": [
+      "scout_engine",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "startup-business-analyst__market-sizing-analysis | score=2 | caps= | /data/data/com.termux/files/home/agents/skills/startup-business-analyst__market-sizing-analysis",
+    "signals": [
+      "primary:angel_investors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "weekly_angel_feed.cron | score=2 | caps=scout_engine,swarm_orchestration | /data/data/com.termux/files/home/scout-swarm-assembly-20261213/crons/weekly_angel_feed.cron",
+    "signals": [
+      "scout_engine",
+      "swarm_orchestration",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "Scouting-Reports | score=2 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports",
+    "signals": [
+      "scout_engine",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "market-opportunity.toml | score=1 | caps= | /data/data/com.termux/files/home/agents/commands/startup-business-analyst/market-opportunity.toml",
+    "signals": [
+      "primary:angel_investors"
+    ],
+    "confidence": 0.6,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "intel_scout_0_121959.txt | score=1 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_0_121959.txt",
+    "signals": [
+      "scout_engine",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.6,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "intel_scout_1_122000.txt | score=1 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_1_122000.txt",
+    "signals": [
+      "scout_engine",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.6,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "intel_scout_2_122001.txt | score=1 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_2_122001.txt",
+    "signals": [
+      "scout_engine",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.6,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "vai_passive_income_pipeline.txt | score=4 | caps=passive_income_pipeline | /storage/ED7B-AD5A/root_2026/vai_passive_income_pipeline.txt",
+    "signals": [
+      "passive_income_pipeline",
+      "primary:distributors"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "passive_income_swarm | score=3 | caps=passive_income_pipeline,swarm_orchestration | /storage/emulated/0/RECOVERY_ZONE/zeroclaw_marketplace_final/passive_income_swarm",
+    "signals": [
+      "passive_income_pipeline",
+      "swarm_orchestration",
+      "primary:distributors"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "marketplace.json | score=2 | caps= | /data/data/com.termux/files/home/.understand-anything/repo/.claude-plugin/marketplace.json",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "marketplace.html | score=2 | caps= | /data/data/com.termux/files/home/Loosies/marketplace.html",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "passive_income_swarm-20261108-165144 | score=2 | caps=passive_income_pipeline,swarm_orchestration | /data/data/com.termux/files/home/passive_income_swarm-20261108-165144",
+    "signals": [
+      "passive_income_pipeline",
+      "swarm_orchestration",
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "zeroclaw_marketplace_final | score=2 | caps= | /data/data/com.termux/files/home/zeroclaw_marketplace_final",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "claude_plugins_marketplace.md | score=2 | caps= | /storage/ED7B-AD5A/r26/Loosies/claude_plugins_marketplace.md",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "passive_income_swarm.json | score=2 | caps=passive_income_pipeline,swarm_orchestration | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/passive_income_swarm.json",
+    "signals": [
+      "passive_income_pipeline",
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "50d54e295637_marketplace.html | score=2 | caps= | /storage/ED7B-AD5A/r26/Whr-A9-verification/by_hash/50d54e295637_marketplace.html",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "c48b5640778f_claude_plugins_marketplace.md | score=2 | caps= | /storage/ED7B-AD5A/r26/Whr-A9-verification/by_hash/c48b5640778f_claude_plugins_marketplace.md",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  }
+]

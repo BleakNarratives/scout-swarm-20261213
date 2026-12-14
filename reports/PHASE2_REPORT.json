@@ -1,0 +1,22 @@
+{
+  "steps": {
+    "molt_audit_syntax": "ok (cron command fix applied via cron_update tool: dropped leading 'Run')",
+    "drafts": {
+      "portfolio_managers": "/data/data/com.termux/files/home/scout-swarm-20261213/reports/drafts/portfolio_managers.md",
+      "executives": "/data/data/com.termux/files/home/scout-swarm-20261213/reports/drafts/executives.md",
+      "angel_investors": "/data/data/com.termux/files/home/scout-swarm-20261213/reports/drafts/angel_investors.md",
+      "distributors": "/data/data/com.termux/files/home/scout-swarm-20261213/reports/drafts/distributors.md"
+    },
+    "chronoscouts": {
+      "existing_signals": 21,
+      "audience_signals": 38,
+      "merged_preview": 59,
+      "original_fixture_overwritten": false,
+      "audience_file": "/data/data/com.termux/files/home/scout-swarm-20261213/integrations/chronoscouts_audience_signals.json",
+      "merged_preview_file": "/data/data/com.termux/files/home/scout-swarm-20261213/integrations/merged_market_signals.preview.json"
+    },
+    "chronoscouts_local_copy": "/data/data/com.termux/files/home/ChronoScouts/fixtures/audience_signals.json (uncommitted in ChronoScouts repo \u2014 review before any run_chronoscouts.sh)",
+    "chronoscouts_git_status": " M run_chronoscouts.sh\n?? adapters/\n?? cron.log\n?? fixtures/audience_signals.json\n?? run_chronoscouts.sh.bak\n?? run_chronoscouts.sh.pre_path.bak\n",
+    "roadmap_updated": true
+  }
+}

@@ -1,0 +1,466 @@
+[
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange} | score=4 | caps=predictive_modeling,market_simulation | /storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+    "signals": [
+      "predictive_modeling",
+      "market_simulation",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "chronoscouts | score=3 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts-v3/chronoscouts",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "market_signals.json | score=3 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts/fixtures/market_signals.json",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "run_chronoscouts.sh | score=3 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts/run_chronoscouts.sh",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "run_chronoscouts.sh.bak | score=3 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts/run_chronoscouts.sh.bak",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "run_chronoscouts.sh.pre_path.bak | score=3 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts/run_chronoscouts.sh.pre_path.bak",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "scout-oracle-navigator | score=2 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/.agents/skills/scout-oracle-navigator",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "ChronoScouts-v3 | score=2 | caps=predictive_modeling,scout_engine | /data/data/com.termux/files/home/ChronoScouts-v3",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "market_prediction_engine.py | score=2 | caps=predictive_modeling,market_simulation | /data/data/com.termux/files/home/Gospel-A9-Whorl-Staging/Kindred_Core/market_prediction_engine.py",
+    "signals": [
+      "predictive_modeling",
+      "market_simulation",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "test_prediction.py | score=2 | caps=predictive_modeling | /data/data/com.termux/files/home/Gospel-A9-Whorl-Staging/Kindred_Core/test_prediction.py",
+    "signals": [
+      "predictive_modeling",
+      "primary:portfolio_managers"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "business_scout.json | score=3 | caps=scout_engine | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/business_scout.json",
+    "signals": [
+      "scout_engine",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "capitulation_prediction_engine.json | score=3 | caps=predictive_modeling,market_simulation | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/capitulation_prediction_engine.json",
+    "signals": [
+      "predictive_modeling",
+      "market_simulation",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "market_scout.json | score=3 | caps=scout_engine | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/market_scout.json",
+    "signals": [
+      "scout_engine",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "passive_income_swarm.json | score=3 | caps=passive_income_pipeline,swarm_orchestration | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/passive_income_swarm.json",
+    "signals": [
+      "passive_income_pipeline",
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "predictive_market_scout.json | score=3 | caps=predictive_modeling,scout_engine | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/predictive_market_scout.json",
+    "signals": [
+      "predictive_modeling",
+      "scout_engine",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "swarm_token_economist.json | score=3 | caps=swarm_orchestration | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_quarantine/swarm_token_economist.json",
+    "signals": [
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "swarm_orchestrator.py | score=3 | caps=swarm_orchestration | /storage/ED7B-AD5A/root_2026/Android-Orchestration/swarm_orchestrator.py",
+    "signals": [
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "swarm-orchestrator | score=2 | caps=swarm_orchestration | /data/data/com.termux/files/home/.agents/swarm-orchestrator",
+    "signals": [
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "swarm-config.json | score=2 | caps=swarm_orchestration | /data/data/com.termux/files/home/.agents/swarm-orchestrator/orchestration/swarm-config.json",
+    "signals": [
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:EXECUTIVES",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "swarm-orchestrator.skill | score=2 | caps=swarm_orchestration | /data/data/com.termux/files/home/swarm-orchestrator.skill",
+    "signals": [
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "Pitch-Scouting-Reports | score=4 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports",
+    "signals": [
+      "scout_engine",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "startup-business-analyst__market-sizing-analysis | score=2 | caps= | /data/data/com.termux/files/home/agents/skills/startup-business-analyst__market-sizing-analysis",
+    "signals": [
+      "primary:angel_investors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "weekly_angel_feed.cron | score=2 | caps=scout_engine,swarm_orchestration | /data/data/com.termux/files/home/scout-swarm-assembly-20261213/crons/weekly_angel_feed.cron",
+    "signals": [
+      "scout_engine",
+      "swarm_orchestration",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "Scouting-Reports | score=2 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports",
+    "signals": [
+      "scout_engine",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "market-opportunity.toml | score=1 | caps= | /data/data/com.termux/files/home/agents/commands/startup-business-analyst/market-opportunity.toml",
+    "signals": [
+      "primary:angel_investors"
+    ],
+    "confidence": 0.6,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "intel_scout_0_121959.txt | score=1 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_0_121959.txt",
+    "signals": [
+      "scout_engine",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.6,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "intel_scout_1_122000.txt | score=1 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_1_122000.txt",
+    "signals": [
+      "scout_engine",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.6,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:ANGEL_INVESTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "intel_scout_2_122001.txt | score=1 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_2_122001.txt",
+    "signals": [
+      "scout_engine",
+      "primary:angel_investors"
+    ],
+    "confidence": 0.6,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "vai_passive_income_pipeline.txt | score=4 | caps=passive_income_pipeline | /storage/ED7B-AD5A/root_2026/vai_passive_income_pipeline.txt",
+    "signals": [
+      "passive_income_pipeline",
+      "primary:distributors"
+    ],
+    "confidence": 0.75,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "passive_income_swarm | score=3 | caps=passive_income_pipeline,swarm_orchestration | /storage/emulated/0/RECOVERY_ZONE/zeroclaw_marketplace_final/passive_income_swarm",
+    "signals": [
+      "passive_income_pipeline",
+      "swarm_orchestration",
+      "primary:distributors"
+    ],
+    "confidence": 0.7,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "marketplace.json | score=2 | caps= | /data/data/com.termux/files/home/.understand-anything/repo/.claude-plugin/marketplace.json",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "marketplace.html | score=2 | caps= | /data/data/com.termux/files/home/Loosies/marketplace.html",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "passive_income_swarm-20261108-165144 | score=2 | caps=passive_income_pipeline,swarm_orchestration | /data/data/com.termux/files/home/passive_income_swarm-20261108-165144",
+    "signals": [
+      "passive_income_pipeline",
+      "swarm_orchestration",
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "zeroclaw_marketplace_final | score=2 | caps= | /data/data/com.termux/files/home/zeroclaw_marketplace_final",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "claude_plugins_marketplace.md | score=2 | caps= | /storage/ED7B-AD5A/r26/Loosies/claude_plugins_marketplace.md",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "passive_income_swarm.json | score=2 | caps=passive_income_pipeline,swarm_orchestration | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/passive_income_swarm.json",
+    "signals": [
+      "passive_income_pipeline",
+      "swarm_orchestration",
+      "primary:executives"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "50d54e295637_marketplace.html | score=2 | caps= | /storage/ED7B-AD5A/r26/Whr-A9-verification/by_hash/50d54e295637_marketplace.html",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  },
+  {
+    "ticker": "AUDIENCE:DISTRIBUTORS",
+    "scout_type": "audience_intel",
+    "severity": "INFO",
+    "summary": "c48b5640778f_claude_plugins_marketplace.md | score=2 | caps= | /storage/ED7B-AD5A/r26/Whr-A9-verification/by_hash/c48b5640778f_claude_plugins_marketplace.md",
+    "signals": [
+      "primary:distributors"
+    ],
+    "confidence": 0.65,
+    "timestamp": "2026-12-14T02:02:53.777149+00:00"
+  }
+]
