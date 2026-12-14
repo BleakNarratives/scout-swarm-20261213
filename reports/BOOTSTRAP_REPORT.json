@@ -1,0 +1,81 @@
+{
+  "project": "/data/data/com.termux/files/home/scout-swarm-20261213",
+  "generated": "2026-12-14T01:23:14.750626+00:00",
+  "total_scout_hits_depth3": 1111,
+  "roots": [
+    {
+      "root": "/data/data/com.termux/files/home",
+      "exists": true,
+      "hits": 309
+    },
+    {
+      "root": "/storage/emulated/0/RECOVERY_ZONE",
+      "exists": true,
+      "hits": 227
+    },
+    {
+      "root": "/storage/emulated/0/RootBase",
+      "exists": true,
+      "hits": 68
+    },
+    {
+      "root": "/storage/emulated/0/ChronoScouts",
+      "exists": false,
+      "hits": 0
+    },
+    {
+      "root": "/storage/ED7B-AD5A/r26",
+      "exists": true,
+      "hits": 320
+    },
+    {
+      "root": "/storage/ED7B-AD5A/root_2026",
+      "exists": true,
+      "hits": 187
+    }
+  ],
+  "alt_chrono": [
+    "/data/data/com.termux/files/home/ChronoScouts",
+    "/data/data/com.termux/files/home/ChronoScouts-v3",
+    "/storage/emulated/0/RootBase/chronoscouts",
+    "/storage/ED7B-AD5A/r26/ChronoScouts"
+  ],
+  "scraper_run_rc": 0,
+  "bashrc": "appended",
+  "bash_aliases": "appended",
+  "gh_user": "BleakNarratives",
+  "repo_url": "https://github.com/BleakNarratives/scout-swarm-20261213",
+  "push": "gh repo create rc=0 out=https://github.com/BleakNarratives/scout-swarm-20261213\nbranch 'main' set up to track 'origin/main'.\n err=To https://github.com/BleakNarratives/scout-swarm-20261213.git\n * [new branch]      HEAD -> main\n",
+  "git": [
+    {
+      "cmd": "git init -b main",
+      "rc": 0,
+      "out": "Initialized empty Git repository in /data/data/com.termux/files/home/scout-swarm-20261213/.git/",
+      "err": ""
+    },
+    {
+      "cmd": "git config user.email scoutswarm@local",
+      "rc": 0,
+      "out": "",
+      "err": ""
+    },
+    {
+      "cmd": "git config user.name ScoutSwarm (ZeroClaw)",
+      "rc": 0,
+      "out": "",
+      "err": ""
+    },
+    {
+      "cmd": "git add -A",
+      "rc": 0,
+      "out": "",
+      "err": ""
+    },
+    {
+      "cmd": "git commit -m Initial commit: scout swarm recon + Phase 0 read-only social scraper (20261213_192314)",
+      "rc": 0,
+      "out": " 848 insertions(+)\n create mode 100644 .gitignore\n create mode 100644 README.md\n create mode 100644 ROADMAP.md\n create mode 100644 crons/INSTALL.md\n create mode 100644 crons/cron_jobs.json\n create mode 100644 inventory/scout_snippets.md\n create mode 100644 logs/.gitkeep\n create mode 100644 logs/scraper_run.log\n create mode 100644 logs/social_signals_20261213_192408.md\n create mode 100755 scripts/social_signal_scraper.py\n create mode 100644 shell/aliases.sh\n create mode 100644 shell/boot_block.sh",
+      "err": ""
+    }
+  ]
+}
