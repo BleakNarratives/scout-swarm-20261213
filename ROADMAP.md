@@ -6,7 +6,7 @@
 - [x] Phase 0 read-only social scraper: HN + Reddit RSS + public RSS → `logs/`
 - [x] Project scaffold + README/ROADMAP + initial GitHub push
 - [x] Tag snippets by audience (v2 word-boundary): PM 116 / execs 252 / angels 13 / distributors 74 / general 708
-- [ ] Cross-reference BleakNarratives public repos (dedupe vs local copies)
+- [x] Cross-reference BleakNarratives public repos (157/160 matched by name/token → `reports/github_crossref.md`)
 
 ## Phase 1 — Local pipelines (no external send)
 - [x] ChronoScouts adapter preview → `integrations/merged_market_signals.preview.json` (draft-only, local)
@@ -14,7 +14,8 @@
 - [ ] Email digest via send-email skill — **human approval gate before send**
 
 ## Phase 2 — Predictive models / PaaS feed
-- [~] ChronoScouts adapter built (`integrations/`, merged preview only — original fixture untouched); PAAS_CORE wiring pending go-ahead
+- [x] ChronoScouts adapter built (`integrations/`, merged preview only — original fixture untouched)
+- [x] PAAS feature-store adapter + feed built (`integrations/paas_adapter.py`, `paas_feature_store.csv/jsonl`)
 - [ ] Backtest vs historical 8-K events; kill signals with no edge
 
 ## Phase 3 — Social amplification (GATED, your explicit approval per channel)

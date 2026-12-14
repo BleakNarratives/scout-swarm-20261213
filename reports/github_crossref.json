@@ -1,0 +1,1775 @@
+{
+  "generated": "2026-12-14T03:15:56.467662+00:00",
+  "public_repos": 160,
+  "matched": 157,
+  "unmatched_repos": [
+    "Dyna",
+    "Eww",
+    "app"
+  ],
+  "matches": [
+    {
+      "repo": "scout-swarm-20261213",
+      "url": "https://github.com/BleakNarratives/scout-swarm-20261213",
+      "description": "ScoutSwarm: passive-income intel recon + Phase 0 read-only social signal scraper (HN/Reddit/RSS). No auto-posting.",
+      "updatedAt": "2026-12-14T01:24:20Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/.zeroclaw/workspace/scout-swarm-20261213",
+        "/data/data/com.termux/files/home/scout-swarm-20261213"
+      ]
+    },
+    {
+      "repo": "code-sorter",
+      "url": "https://github.com/BleakNarratives/code-sorter",
+      "description": "",
+      "updatedAt": "2026-12-09T21:24:12Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/code-sorter"
+      ]
+    },
+    {
+      "repo": "modmind-engines",
+      "url": "https://github.com/BleakNarratives/modmind-engines",
+      "description": "",
+      "updatedAt": "2026-12-09T19:55:36Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/modmind-engines"
+      ]
+    },
+    {
+      "repo": "molt-engines",
+      "url": "https://github.com/BleakNarratives/molt-engines",
+      "description": "",
+      "updatedAt": "2026-12-09T21:24:39Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/molt-engines"
+      ]
+    },
+    {
+      "repo": "ChronoScouts",
+      "url": "https://github.com/BleakNarratives/ChronoScouts",
+      "description": "",
+      "updatedAt": "2026-11-28T09:16:51Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/ChronoScouts",
+        "/data/data/com.termux/files/home/ChronoScouts-v3/chronoscouts",
+        "/data/data/com.termux/files/home/Chronoscouts",
+        "/storage/ED7B-AD5A/r26/ChronoScouts",
+        "/storage/ED7B-AD5A/r26/RootBase/chronoscouts"
+      ]
+    },
+    {
+      "repo": "Meboard",
+      "url": "https://github.com/BleakNarratives/Meboard",
+      "description": "Freebuff project: Meboard",
+      "updatedAt": "2026-11-04T15:53:58Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/meboard"
+      ]
+    },
+    {
+      "repo": "Dangle",
+      "url": "https://github.com/BleakNarratives/Dangle",
+      "description": "",
+      "updatedAt": "2026-12-08T10:35:34Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/Dangle",
+        "/data/data/com.termux/files/home/dangle"
+      ]
+    },
+    {
+      "repo": "dangle-site",
+      "url": "https://github.com/BleakNarratives/dangle-site",
+      "description": "",
+      "updatedAt": "2026-12-09T00:41:16Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/dangle-site"
+      ]
+    },
+    {
+      "repo": "a9-bmad-workbench-public",
+      "url": "https://github.com/BleakNarratives/a9-bmad-workbench-public",
+      "description": "",
+      "updatedAt": "2026-12-04T17:20:18Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/a9-bmad-workbench-public"
+      ]
+    },
+    {
+      "repo": "core_framework",
+      "url": "https://github.com/BleakNarratives/core_framework",
+      "description": "",
+      "updatedAt": "2026-10-04T01:53:16Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/core_framework"
+      ]
+    },
+    {
+      "repo": "FreeBuffin_A_Few_Bleak_Gems_Out",
+      "url": "https://github.com/BleakNarratives/FreeBuffin_A_Few_Bleak_Gems_Out",
+      "description": "",
+      "updatedAt": "2026-11-29T11:47:50Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Dyna",
+      "url": "https://github.com/BleakNarratives/Dyna",
+      "description": "Dynamic-ization of various stuff. ",
+      "updatedAt": "2026-11-28T20:15:15Z",
+      "match_type": "none",
+      "local_paths": []
+    },
+    {
+      "repo": "a9-Hotseat-Too",
+      "url": "https://github.com/BleakNarratives/a9-Hotseat-Too",
+      "description": "",
+      "updatedAt": "2026-11-28T09:16:44Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/a9-Hotseat-Too"
+      ]
+    },
+    {
+      "repo": "moto-BleakAgentConvergence",
+      "url": "https://github.com/BleakNarratives/moto-BleakAgentConvergence",
+      "description": "",
+      "updatedAt": "2026-11-27T04:04:17Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "moto-a9-bmad-0001",
+      "url": "https://github.com/BleakNarratives/moto-a9-bmad-0001",
+      "description": "",
+      "updatedAt": "2026-11-28T09:16:50Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "a9-Implore",
+      "url": "https://github.com/BleakNarratives/a9-Implore",
+      "description": "Grant writer and junk.",
+      "updatedAt": "2026-11-28T09:17:06Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/a9-Implore"
+      ]
+    },
+    {
+      "repo": "kindred_staging",
+      "url": "https://github.com/BleakNarratives/kindred_staging",
+      "description": "",
+      "updatedAt": "2026-11-16T06:39:11Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/kindred_staging"
+      ]
+    },
+    {
+      "repo": "code-city",
+      "url": "https://github.com/BleakNarratives/code-city",
+      "description": "",
+      "updatedAt": "2026-11-16T06:39:53Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/CodeCity"
+      ]
+    },
+    {
+      "repo": "passive-income-swarm",
+      "url": "https://github.com/BleakNarratives/passive-income-swarm",
+      "description": "",
+      "updatedAt": "2026-11-16T06:40:53Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/passive_income_swarm",
+        "/storage/ED7B-AD5A/root_2026/Mrs-Higgins/passive_income_swarm",
+        "/storage/ED7B-AD5A/root_2026/passive_income_swarm",
+        "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Mrs-Higgins/passive_income_swarm",
+        "/storage/emulated/0/RECOVERY_ZONE/passive_income_swarm"
+      ]
+    },
+    {
+      "repo": "Agentic-Almanac",
+      "url": "https://github.com/BleakNarratives/Agentic-Almanac",
+      "description": "",
+      "updatedAt": "2026-09-25T14:57:28Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Vigil",
+      "url": "https://github.com/BleakNarratives/Vigil",
+      "description": "Scouting 2.Go",
+      "updatedAt": "2026-09-08T23:54:30Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "valet-harvester",
+      "url": "https://github.com/BleakNarratives/valet-harvester",
+      "description": "",
+      "updatedAt": "2026-11-12T05:27:44Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/valet-harvester"
+      ]
+    },
+    {
+      "repo": "passive_income_swarm",
+      "url": "https://github.com/BleakNarratives/passive_income_swarm",
+      "description": "FastAPI gateway + Nostr NIP-90 DVM worker: paid AI-inference revenue rail with LNURL-pay settlement",
+      "updatedAt": "2026-11-08T23:06:20Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/passive_income_swarm",
+        "/storage/ED7B-AD5A/root_2026/Mrs-Higgins/passive_income_swarm",
+        "/storage/ED7B-AD5A/root_2026/passive_income_swarm",
+        "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Mrs-Higgins/passive_income_swarm",
+        "/storage/emulated/0/RECOVERY_ZONE/passive_income_swarm"
+      ]
+    },
+    {
+      "repo": "RepoSherpa",
+      "url": "https://github.com/BleakNarratives/RepoSherpa",
+      "description": "",
+      "updatedAt": "2026-11-09T15:53:12Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/RepoSherpa"
+      ]
+    },
+    {
+      "repo": "ShipWrekD-OS-Syntax-AI-Driven-IDE",
+      "url": "https://github.com/BleakNarratives/ShipWrekD-OS-Syntax-AI-Driven-IDE",
+      "description": "Brilliance from the mind of a moron.",
+      "updatedAt": "2025-10-11T08:32:17Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "termux-telegram-worker",
+      "url": "https://github.com/BleakNarratives/termux-telegram-worker",
+      "description": "A minimal, documented Telegram-to-local-worker starter for Termux, with safe setup and health checks.",
+      "updatedAt": "2026-11-09T15:53:15Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/termux-telegram-worker"
+      ]
+    },
+    {
+      "repo": "blue-sky-meetings",
+      "url": "https://github.com/BleakNarratives/blue-sky-meetings",
+      "description": "Freebuff project: Sky Evidence Hub",
+      "updatedAt": "2026-11-09T15:55:41Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "blue-sky-meeting",
+      "url": "https://github.com/BleakNarratives/blue-sky-meeting",
+      "description": "",
+      "updatedAt": "2026-11-08T04:45:27Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Skin-Deep",
+      "url": "https://github.com/BleakNarratives/Skin-Deep",
+      "description": "Digital Tattooist Apprenticeship (Man v Deepseek: V1 Pilot)",
+      "updatedAt": "2026-11-07T20:33:08Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/Skin-Deep",
+        "/data/data/com.termux/files/home/SkinDeep"
+      ]
+    },
+    {
+      "repo": "Context",
+      "url": "https://github.com/BleakNarratives/Context",
+      "description": "",
+      "updatedAt": "2026-11-09T15:56:47Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Vertical-AI-Notebook-LM",
+      "url": "https://github.com/BleakNarratives/Vertical-AI-Notebook-LM",
+      "description": "Interactive audio Deep Dive overview, the Blue Sky Meeting.",
+      "updatedAt": "2026-11-04T05:19:43Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "AskHer",
+      "url": "https://github.com/BleakNarratives/AskHer",
+      "description": "Lolol",
+      "updatedAt": "2026-11-04T04:59:39Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Almost-V1",
+      "url": "https://github.com/BleakNarratives/Almost-V1",
+      "description": "Fingers fucking crossed here smdh",
+      "updatedAt": "2026-10-29T22:51:22Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Ralphie-Chaos-Orchestrator",
+      "url": "https://github.com/BleakNarratives/Ralphie-Chaos-Orchestrator",
+      "description": "",
+      "updatedAt": "2026-10-29T02:37:24Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "MikeyRalphies",
+      "url": "https://github.com/BleakNarratives/MikeyRalphies",
+      "description": "",
+      "updatedAt": "2026-10-27T23:30:05Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/MikeyRalphies"
+      ]
+    },
+    {
+      "repo": "A9-MikeyRalphies",
+      "url": "https://github.com/BleakNarratives/A9-MikeyRalphies",
+      "description": "",
+      "updatedAt": "2026-10-27T20:01:28Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/A9-MikeyRalphies"
+      ]
+    },
+    {
+      "repo": "A9-MikeySwarm",
+      "url": "https://github.com/BleakNarratives/A9-MikeySwarm",
+      "description": "",
+      "updatedAt": "2026-10-27T20:00:55Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/kindred_staging/lib/swarm",
+        "/data/data/com.termux/files/home/kindred_staging/swarm",
+        "/data/data/com.termux/files/home/passive_income_swarm-20261108-165144/swarm",
+        "/data/data/com.termux/files/home/passive_income_swarm/swarm",
+        "/data/data/com.termux/files/home/src/swarm"
+      ]
+    },
+    {
+      "repo": "TAILOR",
+      "url": "https://github.com/BleakNarratives/TAILOR",
+      "description": "Print: \"Hello work!\"",
+      "updatedAt": "2026-10-28T05:57:42Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/TAILOR"
+      ]
+    },
+    {
+      "repo": "BleakAgentConvergence",
+      "url": "https://github.com/BleakNarratives/BleakAgentConvergence",
+      "description": "",
+      "updatedAt": "2026-10-26T00:10:29Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "grimoire-turd-merger",
+      "url": "https://github.com/BleakNarratives/grimoire-turd-merger",
+      "description": "GRIMOIRE turd merger: lean safety bus, TUI, animated demo",
+      "updatedAt": "2026-10-25T17:42:51Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "bin-scripts",
+      "url": "https://github.com/BleakNarratives/bin-scripts",
+      "description": "~/bin operator toolbelt \u2014 secret trapdoor (vault-env, vault_toggle), agentfork, round.sh, memguard/boot_heal/lean_mode/session scripts, and more. Large installed binaries git-excluded.",
+      "updatedAt": "2026-10-25T17:42:49Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "grim-oracle",
+      "url": "https://github.com/BleakNarratives/grim-oracle",
+      "description": "A market-feedback panel that is required to disagree. Local, stdlib, no account.",
+      "updatedAt": "2026-10-25T17:42:47Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Napkin-CAD",
+      "url": "https://github.com/BleakNarratives/Napkin-CAD",
+      "description": "Stuff",
+      "updatedAt": "2026-10-25T07:44:29Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Whorl",
+      "url": "https://github.com/BleakNarratives/Whorl",
+      "description": "Agentic programming language project",
+      "updatedAt": "2026-09-02T05:08:32Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/.whorl",
+        "/data/data/com.termux/files/home/whorl"
+      ]
+    },
+    {
+      "repo": "cloudroom-termux-crostini",
+      "url": "https://github.com/BleakNarratives/cloudroom-termux-crostini",
+      "description": "First rootless native Cloudroom Core build for Android Termux & ChromeOS Crostini with Scrying Cockpit, Diff Theater, and 27-Pillar Whorl/MOLT ACP Substrate",
+      "updatedAt": "2026-10-19T01:33:51Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Whr-A9",
+      "url": "https://github.com/BleakNarratives/Whr-A9",
+      "description": "",
+      "updatedAt": "2026-10-19T00:01:34Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "OpenHeads",
+      "url": "https://github.com/BleakNarratives/OpenHeads",
+      "description": "",
+      "updatedAt": "2026-10-17T02:05:24Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "bleak-vertical-ai",
+      "url": "https://github.com/BleakNarratives/bleak-vertical-ai",
+      "description": "AI expert model boardroom. Multi-persona analysis and adversarial review.",
+      "updatedAt": "2026-10-17T02:04:31Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "bleak-outclaw",
+      "url": "https://github.com/BleakNarratives/bleak-outclaw",
+      "description": "Pro se legal AI toolkit. Citation fraud detection, IRAC arguments, FOIA.",
+      "updatedAt": "2026-10-17T02:04:30Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "bleak-tools",
+      "url": "https://github.com/BleakNarratives/bleak-tools",
+      "description": "The operator toolbelt. Small CLI tools, shims, and utilities in one place.",
+      "updatedAt": "2026-10-17T02:04:28Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "bleak-ui-kit",
+      "url": "https://github.com/BleakNarratives/bleak-ui-kit",
+      "description": "Shared React/Vite starter. Replaces 17 near-identical scaffold repos.",
+      "updatedAt": "2026-10-17T02:04:27Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "bleak-whorl",
+      "url": "https://github.com/BleakNarratives/bleak-whorl",
+      "description": "Field intelligence and agent deployment workbench. Canonical swarm core.",
+      "updatedAt": "2026-10-17T02:04:26Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/bleak-whorl"
+      ]
+    },
+    {
+      "repo": "bleak-verification",
+      "url": "https://github.com/BleakNarratives/bleak-verification",
+      "description": "Verification gate for AI coding agents. Engine plus commercial face.",
+      "updatedAt": "2026-10-17T02:04:25Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "bleak-higgins",
+      "url": "https://github.com/BleakNarratives/bleak-higgins",
+      "description": "Local autonomous SaaS routing pipeline. Canonical home for the Mrs-Higgins family.",
+      "updatedAt": "2026-10-17T02:04:23Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "mrs-higgins-moto",
+      "url": "https://github.com/BleakNarratives/mrs-higgins-moto",
+      "description": "",
+      "updatedAt": "2026-10-16T18:26:52Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "mrs-higgins-a9",
+      "url": "https://github.com/BleakNarratives/mrs-higgins-a9",
+      "description": "",
+      "updatedAt": "2026-10-16T17:40:35Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "mrs-higgins-chromebook",
+      "url": "https://github.com/BleakNarratives/mrs-higgins-chromebook",
+      "description": "",
+      "updatedAt": "2026-10-16T17:33:43Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "a9-codex-grapher",
+      "url": "https://github.com/BleakNarratives/a9-codex-grapher",
+      "description": "",
+      "updatedAt": "2026-10-16T06:28:55Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Swarmulacrum",
+      "url": "https://github.com/BleakNarratives/Swarmulacrum",
+      "description": "",
+      "updatedAt": "2026-10-16T01:02:47Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/storage/ED7B-AD5A/r26/Swarmulacrum"
+      ]
+    },
+    {
+      "repo": "vertical_local",
+      "url": "https://github.com/BleakNarratives/vertical_local",
+      "description": "",
+      "updatedAt": "2026-10-13T12:27:22Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/vertical_local"
+      ]
+    },
+    {
+      "repo": "Kronos-Scouts",
+      "url": "https://github.com/BleakNarratives/Kronos-Scouts",
+      "description": "",
+      "updatedAt": "2026-10-12T02:51:54Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/Kronos-Scouts"
+      ]
+    },
+    {
+      "repo": "Print-Hello-Work",
+      "url": "https://github.com/BleakNarratives/Print-Hello-Work",
+      "description": "Pytch v1.5",
+      "updatedAt": "2026-10-17T08:43:37Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Snarkie",
+      "url": "https://github.com/BleakNarratives/Snarkie",
+      "description": "Shit. It does shit and talks shit, more or less.",
+      "updatedAt": "2026-10-25T19:38:04Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "ConstraintOps",
+      "url": "https://github.com/BleakNarratives/ConstraintOps",
+      "description": "Forensic audits for AI coding agents \u2014 catches agents that narrate work they never did",
+      "updatedAt": "2026-09-11T20:12:52Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Code-City-Apocalypse",
+      "url": "https://github.com/BleakNarratives/Code-City-Apocalypse",
+      "description": "",
+      "updatedAt": "2026-09-08T21:19:22Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "OpenClaw-CLI-But-Better",
+      "url": "https://github.com/BleakNarratives/OpenClaw-CLI-But-Better",
+      "description": "I said it...",
+      "updatedAt": "2026-09-07T23:48:04Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "tribunal",
+      "url": "https://github.com/BleakNarratives/tribunal",
+      "description": "AI agents lie. Tribunal catches them. Adversarial review for coding agents.",
+      "updatedAt": "2026-09-05T06:16:55Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Official-Vertical-AI-Boardroom",
+      "url": "https://github.com/BleakNarratives/Official-Vertical-AI-Boardroom",
+      "description": "AI Expert Model Analysis & Overview",
+      "updatedAt": "2026-09-03T13:31:49Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/Official-Vertical-AI-Boardroom"
+      ]
+    },
+    {
+      "repo": "The-Werkz",
+      "url": "https://github.com/BleakNarratives/The-Werkz",
+      "description": "",
+      "updatedAt": "2026-09-02T05:11:22Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/The-Werkz"
+      ]
+    },
+    {
+      "repo": "Pivot",
+      "url": "https://github.com/BleakNarratives/Pivot",
+      "description": "R&D",
+      "updatedAt": "2026-08-31T05:29:40Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Merkaba",
+      "url": "https://github.com/BleakNarratives/Merkaba",
+      "description": "",
+      "updatedAt": "2026-08-31T04:20:46Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "cipher_digital_invesigation",
+      "url": "https://github.com/BleakNarratives/cipher_digital_invesigation",
+      "description": "",
+      "updatedAt": "2026-08-30T04:09:32Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "SyntaxIntelligence",
+      "url": "https://github.com/BleakNarratives/SyntaxIntelligence",
+      "description": "",
+      "updatedAt": "2026-08-30T04:09:24Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Pytch",
+      "url": "https://github.com/BleakNarratives/Pytch",
+      "description": "",
+      "updatedAt": "2026-08-30T04:09:04Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Poncho-Villa",
+      "url": "https://github.com/BleakNarratives/Poncho-Villa",
+      "description": "The combo, corner pocket ",
+      "updatedAt": "2026-08-30T04:09:31Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "OutcLaw",
+      "url": "https://github.com/BleakNarratives/OutcLaw",
+      "description": "",
+      "updatedAt": "2026-08-30T04:09:12Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "OutClaw-Integration",
+      "url": "https://github.com/BleakNarratives/OutClaw-Integration",
+      "description": "No Proot, No 42  USC 1983, No Team, No Fixed Address, No Problem...",
+      "updatedAt": "2026-08-30T04:08:54Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "NatHub",
+      "url": "https://github.com/BleakNarratives/NatHub",
+      "description": "",
+      "updatedAt": "2026-08-30T04:08:48Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "MemGuard",
+      "url": "https://github.com/BleakNarratives/MemGuard",
+      "description": "PSI-driven OOM defense for memory-capped Linux VMs \u2014 victim steering, controlled sacrifices, and a crash ledger that doubles as experiment data",
+      "updatedAt": "2026-08-30T04:09:33Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Kindred",
+      "url": "https://github.com/BleakNarratives/Kindred",
+      "description": "Kindred \u2014 forge a best friend and partner. Companion packs + persistent memory + Mikey-Model QA gate. Every deliverable ships with its behavioral score.",
+      "updatedAt": "2026-08-30T02:54:09Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Product-Launch-Engine",
+      "url": "https://github.com/BleakNarratives/Product-Launch-Engine",
+      "description": "",
+      "updatedAt": "2026-08-30T00:22:39Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "vibe-sync-skill",
+      "url": "https://github.com/BleakNarratives/vibe-sync-skill",
+      "description": "",
+      "updatedAt": "2026-08-30T00:20:31Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "payment_system",
+      "url": "https://github.com/BleakNarratives/payment_system",
+      "description": "Crypto payment system (Bitcoin + Lightning + Monero) with license-key delivery for the Vertical AI Boardroom",
+      "updatedAt": "2026-08-25T09:29:16Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Concierge",
+      "url": "https://github.com/BleakNarratives/Concierge",
+      "description": "At your service, and shit! ",
+      "updatedAt": "2026-06-10T03:16:24Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/.concierge"
+      ]
+    },
+    {
+      "repo": "sprint-ralphy",
+      "url": "https://github.com/BleakNarratives/sprint-ralphy",
+      "description": "",
+      "updatedAt": "2026-08-25T05:52:31Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "propagated_node",
+      "url": "https://github.com/BleakNarratives/propagated_node",
+      "description": "",
+      "updatedAt": "2026-08-25T05:52:19Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/propagated_node"
+      ]
+    },
+    {
+      "repo": "pattern_journal",
+      "url": "https://github.com/BleakNarratives/pattern_journal",
+      "description": "",
+      "updatedAt": "2026-08-25T05:52:25Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Praudit",
+      "url": "https://github.com/BleakNarratives/Praudit",
+      "description": "",
+      "updatedAt": "2026-08-25T05:52:43Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/.Praudit",
+        "/data/data/com.termux/files/home/Praudit"
+      ]
+    },
+    {
+      "repo": "Negotiator",
+      "url": "https://github.com/BleakNarratives/Negotiator",
+      "description": "",
+      "updatedAt": "2026-08-25T05:51:11Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/Negotiator"
+      ]
+    },
+    {
+      "repo": "EquiNex-Universal-Dashboard",
+      "url": "https://github.com/BleakNarratives/EquiNex-Universal-Dashboard",
+      "description": "Frontend ModMind Mask UI Cross Platform Integration Hub",
+      "updatedAt": "2026-08-25T05:52:15Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Anchor",
+      "url": "https://github.com/BleakNarratives/Anchor",
+      "description": "",
+      "updatedAt": "2026-08-25T05:51:29Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "parsed_output",
+      "url": "https://github.com/BleakNarratives/parsed_output",
+      "description": "",
+      "updatedAt": "2026-08-24T06:12:55Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "PivotCity",
+      "url": "https://github.com/BleakNarratives/PivotCity",
+      "description": "",
+      "updatedAt": "2026-08-24T06:12:24Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "zeroclaw-android",
+      "url": "https://github.com/BleakNarratives/zeroclaw-android",
+      "description": "Enjoy (responsibly). If you wanna. I'm not the boss of you. ",
+      "updatedAt": "2026-10-06T14:26:06Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "whorl-nexus",
+      "url": "https://github.com/BleakNarratives/whorl-nexus",
+      "description": "",
+      "updatedAt": "2026-10-17T08:58:01Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "boomer-switchboard",
+      "url": "https://github.com/BleakNarratives/boomer-switchboard",
+      "description": "The f*ckin they get for the f%ckin they got! ",
+      "updatedAt": "2026-08-21T15:18:38Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Akasha",
+      "url": "https://github.com/BleakNarratives/Akasha",
+      "description": "Meatsuit Benchmark Testing, MeatModel Inception and Sentient Co-Op Dev Sim Sprint Ralphie",
+      "updatedAt": "2026-08-21T15:18:46Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Apex-Recovery",
+      "url": "https://github.com/BleakNarratives/Apex-Recovery",
+      "description": "Asset/Meatsuit location and re-acquisition.",
+      "updatedAt": "2026-10-17T08:43:39Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/apex_recovery"
+      ]
+    },
+    {
+      "repo": "mrs-higgins",
+      "url": "https://github.com/BleakNarratives/mrs-higgins",
+      "description": "She doesn't take shit. None... ",
+      "updatedAt": "2026-08-16T15:57:02Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Ship-Or-Skip",
+      "url": "https://github.com/BleakNarratives/Ship-Or-Skip",
+      "description": "Because you don't know, but you should.",
+      "updatedAt": "2026-10-17T08:43:39Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/Ship-Or-Skip"
+      ]
+    },
+    {
+      "repo": "ProjectCentral",
+      "url": "https://github.com/BleakNarratives/ProjectCentral",
+      "description": "The center of em, as one could surmise (probably]",
+      "updatedAt": "2026-10-17T08:43:40Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/ProjectCentral"
+      ]
+    },
+    {
+      "repo": "Pattern-Atlas",
+      "url": "https://github.com/BleakNarratives/Pattern-Atlas",
+      "description": "You can read. I'll allow it.",
+      "updatedAt": "2026-10-17T08:43:41Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/PatternAtlas"
+      ]
+    },
+    {
+      "repo": "New-SaaS-Launchpad",
+      "url": "https://github.com/BleakNarratives/New-SaaS-Launchpad",
+      "description": "Because all of the cool names were already in use!",
+      "updatedAt": "2026-10-17T08:43:42Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "CodeMentor-MVP",
+      "url": "https://github.com/BleakNarratives/CodeMentor-MVP",
+      "description": "Because let's face it, you suck at this...",
+      "updatedAt": "2026-10-17T08:43:43Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/CodeMentor-MVP",
+        "/data/data/com.termux/files/home/CodeMentor_MVP"
+      ]
+    },
+    {
+      "repo": "Mrs-Higgins-SaaS",
+      "url": "https://github.com/BleakNarratives/Mrs-Higgins-SaaS",
+      "description": "Just give her the damn invoice already",
+      "updatedAt": "2026-10-17T08:43:44Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/mrs_higgins_saas"
+      ]
+    },
+    {
+      "repo": "Brown-Hat",
+      "url": "https://github.com/BleakNarratives/Brown-Hat",
+      "description": "Brownteaming: because everyone shits, and nobody enjoys wiping. ",
+      "updatedAt": "2026-06-10T03:16:52Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "bleak-core-toolbox",
+      "url": "https://github.com/BleakNarratives/bleak-core-toolbox",
+      "description": "Consolidated CLI tools and utility scripts for the Mrs-Higgins ecosystem.",
+      "updatedAt": "2026-10-17T08:43:45Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "bleak-datacampus",
+      "url": "https://github.com/BleakNarratives/bleak-datacampus",
+      "description": "Education runtime for students, cohorts, and sandbox vault records.",
+      "updatedAt": "2026-10-17T08:43:46Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Mrs-Higgins-Front-Desk-Lady",
+      "url": "https://github.com/BleakNarratives/Mrs-Higgins-Front-Desk-Lady",
+      "description": "",
+      "updatedAt": "2026-10-17T08:43:47Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "This-Shit",
+      "url": "https://github.com/BleakNarratives/This-Shit",
+      "description": "",
+      "updatedAt": "2026-10-17T08:43:48Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "foxwoodacademy",
+      "url": "https://github.com/BleakNarratives/foxwoodacademy",
+      "description": "",
+      "updatedAt": "2026-10-17T08:43:49Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/foxwoodacademy"
+      ]
+    },
+    {
+      "repo": "Hermes-Android-BleakNarratives",
+      "url": "https://github.com/BleakNarratives/Hermes-Android-BleakNarratives",
+      "description": "#Hermes JS agent compiled for Android. Go your good way, brothers and sisters! ",
+      "updatedAt": "2026-06-10T03:16:04Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Vertical-AI-V4",
+      "url": "https://github.com/BleakNarratives/Vertical-AI-V4",
+      "description": "",
+      "updatedAt": "2026-06-10T03:16:06Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Gemini-CLI-Bridge",
+      "url": "https://github.com/BleakNarratives/Gemini-CLI-Bridge",
+      "description": "",
+      "updatedAt": "2026-05-06T22:09:06Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "askhole-cli",
+      "url": "https://github.com/BleakNarratives/askhole-cli",
+      "description": "Your guide on the way down. ",
+      "updatedAt": "2026-08-21T15:18:58Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Tracer",
+      "url": "https://github.com/BleakNarratives/Tracer",
+      "description": "Digital Dominance",
+      "updatedAt": "2026-10-17T08:43:50Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "modmind-shell",
+      "url": "https://github.com/BleakNarratives/modmind-shell",
+      "description": "",
+      "updatedAt": "2026-04-29T14:52:49Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/.modmind",
+        "/data/data/com.termux/files/home/ModMind",
+        "/data/data/com.termux/files/home/modmind"
+      ]
+    },
+    {
+      "repo": "ZeroClaw-OSINT-Marketplace",
+      "url": "https://github.com/BleakNarratives/ZeroClaw-OSINT-Marketplace",
+      "description": "Molt-driven Zeroclaw",
+      "updatedAt": "2026-06-10T03:16:45Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/storage/ED7B-AD5A/root_2026/ZeroClaw-OSINT-Marketplace",
+        "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/ZeroClaw-OSINT-Marketplace"
+      ]
+    },
+    {
+      "repo": "Automation-DNA",
+      "url": "https://github.com/BleakNarratives/Automation-DNA",
+      "description": "Future Run Plan Predictive Modeling for Commercial Interests (and shit).",
+      "updatedAt": "2026-10-17T08:43:51Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "odds-of-the-gods",
+      "url": "https://github.com/BleakNarratives/odds-of-the-gods",
+      "description": "Pantheon based immersive rpg online casino game",
+      "updatedAt": "2025-10-31T10:36:47Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "crown-jules",
+      "url": "https://github.com/BleakNarratives/crown-jules",
+      "description": "Google Jules CLI+",
+      "updatedAt": "2026-08-03T14:55:05Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Smell-Scan",
+      "url": "https://github.com/BleakNarratives/Smell-Scan",
+      "description": "What I'm stepping in. ",
+      "updatedAt": "2026-04-20T10:09:58Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Meatwatch",
+      "url": "https://github.com/BleakNarratives/Meatwatch",
+      "description": "Just watch... Just you watch. ",
+      "updatedAt": "2026-10-17T08:44:01Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "EquiLex",
+      "url": "https://github.com/BleakNarratives/EquiLex",
+      "description": "Compliance monitor for Android devs",
+      "updatedAt": "2026-04-19T22:53:42Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Eww",
+      "url": "https://github.com/BleakNarratives/Eww",
+      "description": "Gemini screwed the pooch again",
+      "updatedAt": "2026-08-21T15:18:59Z",
+      "match_type": "none",
+      "local_paths": []
+    },
+    {
+      "repo": "Tentative-Title",
+      "url": "https://github.com/BleakNarratives/Tentative-Title",
+      "description": "Pool's closed. ",
+      "updatedAt": "2026-04-07T10:26:48Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "motherbrain",
+      "url": "https://github.com/BleakNarratives/motherbrain",
+      "description": "MotherBrain \u2014 Vertical AI on Android",
+      "updatedAt": "2026-10-17T08:58:02Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "hotseat",
+      "url": "https://github.com/BleakNarratives/hotseat",
+      "description": "3 personas. 1 idea. No survivors. ",
+      "updatedAt": "2026-10-17T08:43:14Z",
+      "match_type": "exact-name",
+      "local_paths": [
+        "/data/data/com.termux/files/home/hotseat"
+      ]
+    },
+    {
+      "repo": "Vert-AI-AI-Studio-Fromtend",
+      "url": "https://github.com/BleakNarratives/Vert-AI-AI-Studio-Fromtend",
+      "description": "See repo name, you know? There you go... Nicely done.",
+      "updatedAt": "2026-03-16T07:03:08Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "goose-mobile-foxwood-academy",
+      "url": "https://github.com/BleakNarratives/goose-mobile-foxwood-academy",
+      "description": "website",
+      "updatedAt": "2026-04-07T00:14:57Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "are_n_dee",
+      "url": "https://github.com/BleakNarratives/are_n_dee",
+      "description": "Just fuckin off...",
+      "updatedAt": "2026-08-21T15:19:00Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "benefinder",
+      "url": "https://github.com/BleakNarratives/benefinder",
+      "description": "Aide Engine 2.0 powered by Claude 4.5 Sonnet",
+      "updatedAt": "2026-10-17T08:43:53Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Vertical-AI",
+      "url": "https://github.com/BleakNarratives/Vertical-AI",
+      "description": "Leave the competition at ground level",
+      "updatedAt": "2026-06-16T10:30:19Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/storage/ED7B-AD5A/root_2026/directive_how_do_we_get_vertical_ai_and_openclaw_integrated_into_code_city,_get_code_city_online,_then_use_it_as_a_base_of_operations_for_the_orchestrator_to_leverage_the_various_ai_driven_agentic_swarms_that_we_have_created.md",
+        "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/directive_how_do_we_get_vertical_ai_and_openclaw_integrated_into_code_city,_get_code_city_online,_then_use_it_as_a_base_of_operations_for_the_orchestrator_to_leverage_the_various_ai_driven_agentic_swarms_that_we_have_created.md"
+      ]
+    },
+    {
+      "repo": "Kick-Rock",
+      "url": "https://github.com/BleakNarratives/Kick-Rock",
+      "description": "Say goodbye to bad company (with class optional)",
+      "updatedAt": "2026-08-21T15:19:01Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "ModMind-Hub",
+      "url": "https://github.com/BleakNarratives/ModMind-Hub",
+      "description": "Gimme my bread!",
+      "updatedAt": "2026-10-17T08:43:54Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/.modmind",
+        "/data/data/com.termux/files/home/ModMind",
+        "/data/data/com.termux/files/home/modmind"
+      ]
+    },
+    {
+      "repo": "ModMind-GlassRing-and-Company",
+      "url": "https://github.com/BleakNarratives/ModMind-GlassRing-and-Company",
+      "description": "Novel tech R & D repository.",
+      "updatedAt": "2026-08-21T15:19:02Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/.modmind",
+        "/data/data/com.termux/files/home/ModMind",
+        "/data/data/com.termux/files/home/modmind"
+      ]
+    },
+    {
+      "repo": "fd_cohort",
+      "url": "https://github.com/BleakNarratives/fd_cohort",
+      "description": "An aide for your adult hobbies",
+      "updatedAt": "2026-08-21T15:19:04Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "boa_bundle",
+      "url": "https://github.com/BleakNarratives/boa_bundle",
+      "description": "",
+      "updatedAt": "2026-10-17T08:43:55Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "root_2025",
+      "url": "https://github.com/BleakNarratives/root_2025",
+      "description": "The whole enchilada (but not really though)",
+      "updatedAt": "2026-10-17T08:43:56Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "riffusion-live-wrapper",
+      "url": "https://github.com/BleakNarratives/riffusion-live-wrapper",
+      "description": "",
+      "updatedAt": "2026-08-21T15:19:04Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "claude-live-wrapper",
+      "url": "https://github.com/BleakNarratives/claude-live-wrapper",
+      "description": "Live AI wrapper for Claude",
+      "updatedAt": "2026-08-21T15:19:06Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "gemini-live-wrapper",
+      "url": "https://github.com/BleakNarratives/gemini-live-wrapper",
+      "description": "",
+      "updatedAt": "2026-08-21T15:19:07Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "copilot-live-wrapper",
+      "url": "https://github.com/BleakNarratives/copilot-live-wrapper",
+      "description": "Live AI wrapper for Copilot",
+      "updatedAt": "2026-06-16T10:30:24Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "homeless-deployment-kit",
+      "url": "https://github.com/BleakNarratives/homeless-deployment-kit",
+      "description": "Proof: Deploying novel cryptography from a homeless phone",
+      "updatedAt": "2026-08-21T15:19:08Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "ModMind-Rapper2.0",
+      "url": "https://github.com/BleakNarratives/ModMind-Rapper2.0",
+      "description": "Novel Gemini Wrapper conceptualization ",
+      "updatedAt": "2026-10-17T08:43:57Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/.modmind",
+        "/data/data/com.termux/files/home/ModMind",
+        "/data/data/com.termux/files/home/modmind"
+      ]
+    },
+    {
+      "repo": "app",
+      "url": "https://github.com/BleakNarratives/app",
+      "description": "calvin_arsenal",
+      "updatedAt": "2026-08-21T15:19:10Z",
+      "match_type": "none",
+      "local_paths": []
+    },
+    {
+      "repo": "DevIDE",
+      "url": "https://github.com/BleakNarratives/DevIDE",
+      "description": "",
+      "updatedAt": "2026-10-17T08:43:58Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "celtic-loom",
+      "url": "https://github.com/BleakNarratives/celtic-loom",
+      "description": "",
+      "updatedAt": "2026-06-16T10:30:30Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "claudio_jr",
+      "url": "https://github.com/BleakNarratives/claudio_jr",
+      "description": "Here it is. Be gentle...",
+      "updatedAt": "2026-10-17T08:44:03Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "reverse_filter",
+      "url": "https://github.com/BleakNarratives/reverse_filter",
+      "description": "See repo name, you know? There you go... Nicely done.",
+      "updatedAt": "2025-11-03T00:34:53Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "ShipWrekD-OS",
+      "url": "https://github.com/BleakNarratives/ShipWrekD-OS",
+      "description": "AI-first operating system and development frameworks",
+      "updatedAt": "2026-10-17T08:43:59Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "another-flop",
+      "url": "https://github.com/BleakNarratives/another-flop",
+      "description": "Why is everything I do a mess?",
+      "updatedAt": "2026-08-21T15:19:11Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "Rampage-Refactor",
+      "url": "https://github.com/BleakNarratives/Rampage-Refactor",
+      "description": "Lolol just wait...",
+      "updatedAt": "2026-10-17T08:44:02Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "ModMind-Identity-Utility",
+      "url": "https://github.com/BleakNarratives/ModMind-Identity-Utility",
+      "description": "Cross-platform identification+",
+      "updatedAt": "2026-08-21T15:19:12Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/.modmind",
+        "/data/data/com.termux/files/home/ModMind",
+        "/data/data/com.termux/files/home/modmind"
+      ]
+    },
+    {
+      "repo": "ShipWrekD-OS-Syntax-AI-Driven-IDE-Version-2.0",
+      "url": "https://github.com/BleakNarratives/ShipWrekD-OS-Syntax-AI-Driven-IDE-Version-2.0",
+      "description": "",
+      "updatedAt": "2026-10-17T08:44:00Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "ChAImeleon",
+      "url": "https://github.com/BleakNarratives/ChAImeleon",
+      "description": "ML Shenanigans Project",
+      "updatedAt": "2026-10-17T08:44:03Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "nesting_bestie_taylor_demo",
+      "url": "https://github.com/BleakNarratives/nesting_bestie_taylor_demo",
+      "description": "Congrats Taylor & Joe!",
+      "updatedAt": "2026-06-16T10:30:49Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "nesting_bestie",
+      "url": "https://github.com/BleakNarratives/nesting_bestie",
+      "description": "One less unexpected pregnancy worry at a time.",
+      "updatedAt": "2026-10-17T08:44:01Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "keymaster",
+      "url": "https://github.com/BleakNarratives/keymaster",
+      "description": "AR fabrication and replication aide",
+      "updatedAt": "2025-09-30T17:09:35Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    },
+    {
+      "repo": "homeless_mike_tarot",
+      "url": "https://github.com/BleakNarratives/homeless_mike_tarot",
+      "description": "See repo name, you know? There you go... Nicely done.",
+      "updatedAt": "2025-09-04T04:49:00Z",
+      "match_type": "substring",
+      "local_paths": [
+        "/data/data/com.termux/files/home/@",
+        "/data/data/com.termux/files/home/~"
+      ]
+    }
+  ],
+  "local_top_no_repo_sample": [
+    "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports",
+    "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Pitch-Scouting-Reports",
+    "/storage/ED7B-AD5A/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+    "/storage/ED7B-AD5A/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+    "/storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+    "/data/data/com.termux/files/home/.agents/skills/scout-oracle-navigator",
+    "/data/data/com.termux/files/home/.agents/swarm-orchestrator",
+    "/data/data/com.termux/files/home/.bob/skills/scout-oracle-navigator",
+    "/data/data/com.termux/files/home/.claude/skills/scout-oracle-navigator",
+    "/data/data/com.termux/files/home/.codex/skills/scout-oracle-navigator",
+    "/data/data/com.termux/files/home/agents/skills/startup-business-analyst__market-sizing-analysis",
+    "/data/data/com.termux/files/home/ChronoScouts-v3",
+    "/data/data/com.termux/files/home/market-sim-engine",
+    "/data/data/com.termux/files/home/passive_income_swarm-20261108-165144",
+    "/data/data/com.termux/files/home/skills_hub/core/scout-oracle-navigator",
+    "/data/data/com.termux/files/home/swarm-orchestrator",
+    "/data/data/com.termux/files/home/zeroclaw_marketplace_final",
+    "/storage/emulated/0/RECOVERY_ZONE/Market-Prediction-Engine",
+    "/storage/emulated/0/RECOVERY_ZONE/zeroclaw_marketplace_final",
+    "/storage/emulated/0/RECOVERY_ZONE/zeroclaw_marketplace_final/passive_income_swarm/marketing",
+    "/storage/emulated/0/RootBase/zeroclaw_marketplace_final",
+    "/storage/ED7B-AD5A/r26/Market-Prediction-Engine",
+    "/storage/ED7B-AD5A/r26/market-sim-engine",
+    "/storage/ED7B-AD5A/root_2026/project_incubator (1)/openclaw_market_signals",
+    "/storage/ED7B-AD5A/root_2026/project_incubator/openclaw_market_signals"
+  ],
+  "gh_error": ""
+}

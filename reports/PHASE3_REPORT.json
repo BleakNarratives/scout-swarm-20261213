@@ -1,0 +1,58 @@
+{
+  "steps": {
+    "polished_drafts": "/data/data/com.termux/files/home/scout-swarm-20261213/reports/drafts/polished",
+    "gh_repos_total": 175,
+    "gh_repos_public": 160,
+    "gh_error": "",
+    "gh_matched": 157,
+    "gh_unmatched_repos": [
+      "Dyna",
+      "Eww",
+      "app"
+    ],
+    "local_top_no_repo_sample": [
+      "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports",
+      "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Pitch-Scouting-Reports",
+      "/storage/ED7B-AD5A/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/storage/ED7B-AD5A/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/data/data/com.termux/files/home/.agents/skills/scout-oracle-navigator",
+      "/data/data/com.termux/files/home/.agents/swarm-orchestrator",
+      "/data/data/com.termux/files/home/.bob/skills/scout-oracle-navigator",
+      "/data/data/com.termux/files/home/.claude/skills/scout-oracle-navigator",
+      "/data/data/com.termux/files/home/.codex/skills/scout-oracle-navigator"
+    ],
+    "crossref_md": "/data/data/com.termux/files/home/scout-swarm-20261213/reports/github_crossref.md",
+    "paas_candidates": [
+      "/data/data/com.termux/files/home/PAAS_CORE",
+      "/data/data/com.termux/files/home/market-sim-engine",
+      "/storage/ED7B-AD5A/r26/market-sim-engine",
+      "/storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/simulation_foundry",
+      "/storage/ED7B-AD5A/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/storage/ED7B-AD5A/root_2026/project_incubator/simulation_foundry",
+      "/storage/ED7B-AD5A/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/storage/ED7B-AD5A/root_2026/project_incubator (1)/simulation_foundry"
+    ],
+    "paas_dirs_walked": 7130,
+    "paas_primary": "/data/data/com.termux/files/home/PAAS_CORE",
+    "feature_rows": 1111,
+    "feature_cols": 43,
+    "paas_adapter": "/data/data/com.termux/files/home/scout-swarm-20261213/integrations/paas_adapter.py",
+    "paas_primary_top_level": [
+      ".git",
+      "ARCHITECTURE.md",
+      "README.md",
+      "assets",
+      "ground_truth_analyzer.py",
+      "pipeline_manager.py",
+      "pitch_engine.py",
+      "registry"
+    ],
+    "paas_primary_readme_head": "# PAAS (Predictive Analysis as a Service)\n\nThe engine for automated modular business operations. Integrates swarm-intelligence, market-rightness analytics, and autonomous outreach with integrated legal risk management.\n\n## Components\n- **PitchEngine**: Dynamic pitch generation.\n- **GroundTruthAnalyzer**: Market-rightness verification.\n- **LegalEarlyWarningSystem**: Flank security/compliance scanning.\n- **AutonomousOutreachPipeline**: End-to-end swarm blitz orchestration.\n",
+    "paas_dropin_py": "/data/data/com.termux/files/home/PAAS_CORE/scoutswarm_adapter.py",
+    "paas_dropin_csv": "/data/data/com.termux/files/home/PAAS_CORE/scoutswarm_feature_store.csv",
+    "paas_git_status": "?? scoutswarm_adapter.py\n?? scoutswarm_feature_store.csv\n",
+    "roadmap_updated": true
+  }
+}

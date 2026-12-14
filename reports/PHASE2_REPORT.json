@@ -17,6 +17,12 @@
     },
     "chronoscouts_local_copy": "/data/data/com.termux/files/home/ChronoScouts/fixtures/audience_signals.json (uncommitted in ChronoScouts repo \u2014 review before any run_chronoscouts.sh)",
     "chronoscouts_git_status": " M run_chronoscouts.sh\n?? adapters/\n?? cron.log\n?? fixtures/audience_signals.json\n?? run_chronoscouts.sh.bak\n?? run_chronoscouts.sh.pre_path.bak\n",
-    "roadmap_updated": true
+    "roadmap_updated": true,
+    "git_add_rc": 0,
+    "git_add_force_rc": 0,
+    "git_commit": "rc=0  preview, roadmap update\n 11 files changed, 1648 insertions(+), 5 deletions(-)\n create mode 100644 integrations/chronoscouts_audience_signals.json\n create mode 100644 integrations/merged_market_signals.preview.json\n create mode 100644 reports/PHASE2_REPORT.json\n create mode 100644 reports/PHASE2_REPORT.md\n create mode 100644 reports/drafts/INDEX.md\n create mode 100644 reports/drafts/angel_investors.md\n create mode 100644 reports/drafts/distributors.md\n create mode 100644 reports/drafts/executives.md\n create mode 100644 reports/drafts/portfolio_managers.md\n create mode 100644 scripts/phase2.py\n ",
+    "git_push": "rc=0  To https://github.com/BleakNarratives/scout-swarm-20261213.git\n   a231b1f..07b386e  main -> main\n",
+    "git_status_after": "",
+    "git_log": "07b386e Phase 2: audience draft packs (human-review), ChronoScouts adapter preview, roadmap update\na231b1f Cleanup: drop scratch final_check2, sync PHASE1_1 report json\n6f22f35 Phase 1.1: robust Reddit/Lemmy fallback, HTML-block aware scraper, retag v2 word-boundary fixes\n"
   }
 }
