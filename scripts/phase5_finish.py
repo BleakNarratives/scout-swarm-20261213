@@ -11,7 +11,7 @@ import json, pathlib, subprocess, datetime, collections, re, math, shutil, hashl
 HOME = pathlib.Path("/data/data/com.termux/files/home")
 P = HOME / "scout-swarm-20261213"
 CHRONO = HOME / "ChronoScouts"
-SRC_PITCH = pathlib.Path("/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports")
+SRC_PITCH = pathlib.Path("/sdcard/root_2026/Pitch-Scouting-Reports")
 STAGE = HOME / "pitch-scouting-reports-publish"
 REPO = "https://github.com/BleakNarratives/scout-swarm-20261213"
 report = {"steps": {}, "generated": datetime.datetime.now(datetime.timezone.utc).isoformat()}

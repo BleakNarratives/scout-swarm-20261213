@@ -7,19 +7,19 @@
       "bytes": 21527,
       "hits": {},
       "file_list": [
-        "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports/CaseyOS_pitch.txt",
-        "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports/Chew_Plumbing_pitch.txt",
-        "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports/Countryside_Motors_pitch.txt",
-        "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports/RCB_Bank_pitch.txt",
-        "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports/Restaurant_General_pitch.txt",
-        "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports/reports/Chew_Plumbing_pitch.txt",
-        "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports/reports/Countryside_Motors_pitch.txt",
-        "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports/reports/RCB_Bank_pitch.txt",
-        "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports/reports/Restaurant_General_pitch.txt",
-        "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports/reports/Rural_Revive_pitch.txt"
+        "/sdcard/root_2026/Pitch-Scouting-Reports/CaseyOS_pitch.txt",
+        "/sdcard/root_2026/Pitch-Scouting-Reports/Chew_Plumbing_pitch.txt",
+        "/sdcard/root_2026/Pitch-Scouting-Reports/Countryside_Motors_pitch.txt",
+        "/sdcard/root_2026/Pitch-Scouting-Reports/RCB_Bank_pitch.txt",
+        "/sdcard/root_2026/Pitch-Scouting-Reports/Restaurant_General_pitch.txt",
+        "/sdcard/root_2026/Pitch-Scouting-Reports/reports/Chew_Plumbing_pitch.txt",
+        "/sdcard/root_2026/Pitch-Scouting-Reports/reports/Countryside_Motors_pitch.txt",
+        "/sdcard/root_2026/Pitch-Scouting-Reports/reports/RCB_Bank_pitch.txt",
+        "/sdcard/root_2026/Pitch-Scouting-Reports/reports/Restaurant_General_pitch.txt",
+        "/sdcard/root_2026/Pitch-Scouting-Reports/reports/Rural_Revive_pitch.txt"
       ],
       "truncated": false,
-      "path": "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports"
+      "path": "/sdcard/root_2026/Pitch-Scouting-Reports"
     },
     "project_incubator": {
       "exists": true,
@@ -27,15 +27,15 @@
       "bytes": 3668,
       "hits": {},
       "file_list": [
-        "/storage/ED7B-AD5A/root_2026/project_incubator/README.md",
-        "/storage/ED7B-AD5A/root_2026/project_incubator/agentic_curriculum_exchange/README.md",
-        "/storage/ED7B-AD5A/root_2026/project_incubator/ethics_vault/README.md",
-        "/storage/ED7B-AD5A/root_2026/project_incubator/openclaw_market_signals/README.md",
-        "/storage/ED7B-AD5A/root_2026/project_incubator/pattern_atlas/README.md",
-        "/storage/ED7B-AD5A/root_2026/project_incubator/simulation_foundry/README.md"
+        "/sdcard/root_2026/project_incubator/README.md",
+        "/sdcard/root_2026/project_incubator/agentic_curriculum_exchange/README.md",
+        "/sdcard/root_2026/project_incubator/ethics_vault/README.md",
+        "/sdcard/root_2026/project_incubator/openclaw_market_signals/README.md",
+        "/sdcard/root_2026/project_incubator/pattern_atlas/README.md",
+        "/sdcard/root_2026/project_incubator/simulation_foundry/README.md"
       ],
       "truncated": false,
-      "path": "/storage/ED7B-AD5A/root_2026/project_incubator"
+      "path": "/sdcard/root_2026/project_incubator"
     },
     "simulation_foundry": {
       "exists": true,
@@ -43,10 +43,10 @@
       "bytes": 597,
       "hits": {},
       "file_list": [
-        "/storage/ED7B-AD5A/root_2026/project_incubator/simulation_foundry/README.md"
+        "/sdcard/root_2026/project_incubator/simulation_foundry/README.md"
       ],
       "truncated": false,
-      "path": "/storage/ED7B-AD5A/root_2026/project_incubator/simulation_foundry"
+      "path": "/sdcard/root_2026/project_incubator/simulation_foundry"
     }
   }
 }

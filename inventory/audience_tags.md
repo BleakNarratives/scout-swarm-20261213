@@ -42,13 +42,13 @@ Fixes vs v1: word-boundary matching (changelog no longer matches angel), generic
 
 ### /sdcard/ChronoScouts (exists=False, hits=None)
 
-### /storage/ED7B-AD5A/r26 (exists=True, hits=320)
+### /sdcard/r26 (exists=True, hits=320)
 - general_swarm_intel: 187
 - executives: 90
 - portfolio_managers: 36
 - distributors: 7
 
-### /storage/ED7B-AD5A/root_2026 (exists=True, hits=187)
+### /sdcard/root_2026 (exists=True, hits=187)
 - general_swarm_intel: 133
 - executives: 24
 - distributors: 14
@@ -56,9 +56,9 @@ Fixes vs v1: word-boundary matching (changelog no longer matches angel), generic
 - portfolio_managers: 6
 
 ## Top portfolio_managers (v2)
-- `{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` (score 4) - /storage/ED7B-AD5A/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}
-- `{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` (score 4) - /storage/ED7B-AD5A/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}
-- `{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` (score 4) - /storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}
+- `{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` (score 4) - /sdcard/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}
+- `{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` (score 4) - /sdcard/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}
+- `{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` (score 4) - /sdcard/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}
 - `chronoscouts` (score 3) - ~/ChronoScouts-v3/chronoscouts
 - `market_signals.json` (score 3) - ~/ChronoScouts/fixtures/market_signals.json
 - `market_signals.json` (score 3) - ~/Chronoscouts/fixtures/market_signals.json
@@ -67,7 +67,7 @@ Fixes vs v1: word-boundary matching (changelog no longer matches angel), generic
 - `run_chronoscouts.sh.pre_path.bak` (score 3) - ~/ChronoScouts/run_chronoscouts.sh.pre_path.bak
 - `market_signals.json` (score 3) - ~/Kronos-Scouts/fixtures/market_signals.json
 - `market_signals.json` (score 3) - RootBase/chronoscouts/fixtures/market_signals.json
-- `market_signals.json` (score 3) - /storage/ED7B-AD5A/r26/ChronoScouts/fixtures/market_signals.json
+- `market_signals.json` (score 3) - /sdcard/r26/ChronoScouts/fixtures/market_signals.json
 
 ## Top executives (v2)
 - `business_scout.json` (score 3) - /sdcard/RECOVERY_ZONE/Mrs-Higgins-SaaS/saas_packages/saas_packages/business_scout.json
@@ -79,27 +79,27 @@ Fixes vs v1: word-boundary matching (changelog no longer matches angel), generic
 - `capitulation_prediction_engine.json` (score 3) - /sdcard/RECOVERY_ZONE/Mrs-Higgins-SaaS/saas_packages/saas_quarantine/capitulation_prediction_engine.json
 - `predictive_market_scout.json` (score 3) - /sdcard/RECOVERY_ZONE/Mrs-Higgins-SaaS/saas_packages/saas_quarantine/predictive_market_scout.json
 - `swarm_token_economist.json` (score 3) - /sdcard/RECOVERY_ZONE/Mrs-Higgins-SaaS/saas_packages/saas_quarantine/swarm_token_economist.json
-- `business_scout.json` (score 3) - /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/business_scout.json
-- `capitulation_prediction_engine.json` (score 3) - /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/capitulation_prediction_engine.json
-- `market_scout.json` (score 3) - /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/market_scout.json
+- `business_scout.json` (score 3) - /sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/business_scout.json
+- `capitulation_prediction_engine.json` (score 3) - /sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/capitulation_prediction_engine.json
+- `market_scout.json` (score 3) - /sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/market_scout.json
 
 ## Top angel_investors (v2)
-- `Pitch-Scouting-Reports` (score 4) - /storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports
-- `Pitch-Scouting-Reports` (score 4) - /storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Pitch-Scouting-Reports
+- `Pitch-Scouting-Reports` (score 4) - /sdcard/root_2026/Pitch-Scouting-Reports
+- `Pitch-Scouting-Reports` (score 4) - /sdcard/root_2026/zeroclaw_lab_broker/Pitch-Scouting-Reports
 - `startup-business-analyst__market-sizing-analysis` (score 2) - ~/agents/skills/startup-business-analyst__market-sizing-analysis
 - `weekly_angel_feed.cron` (score 2) - ~/scout-swarm-assembly-20261213/crons/weekly_angel_feed.cron
-- `Scouting-Reports` (score 2) - /storage/ED7B-AD5A/root_2026/Scouting-Reports
-- `Scouting-Reports` (score 2) - /storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Scouting-Reports
+- `Scouting-Reports` (score 2) - /sdcard/root_2026/Scouting-Reports
+- `Scouting-Reports` (score 2) - /sdcard/root_2026/zeroclaw_lab_broker/Scouting-Reports
 - `market-opportunity.toml` (score 1) - ~/agents/commands/startup-business-analyst/market-opportunity.toml
-- `intel_scout_0_121959.txt` (score 1) - /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_0_121959.txt
-- `intel_scout_1_122000.txt` (score 1) - /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_1_122000.txt
-- `intel_scout_2_122001.txt` (score 1) - /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_2_122001.txt
-- `intel_scout_0_121959.txt` (score 1) - /storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Scouting-Reports/intel_scout_0_121959.txt
-- `intel_scout_1_122000.txt` (score 1) - /storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Scouting-Reports/intel_scout_1_122000.txt
+- `intel_scout_0_121959.txt` (score 1) - /sdcard/root_2026/Scouting-Reports/intel_scout_0_121959.txt
+- `intel_scout_1_122000.txt` (score 1) - /sdcard/root_2026/Scouting-Reports/intel_scout_1_122000.txt
+- `intel_scout_2_122001.txt` (score 1) - /sdcard/root_2026/Scouting-Reports/intel_scout_2_122001.txt
+- `intel_scout_0_121959.txt` (score 1) - /sdcard/root_2026/zeroclaw_lab_broker/Scouting-Reports/intel_scout_0_121959.txt
+- `intel_scout_1_122000.txt` (score 1) - /sdcard/root_2026/zeroclaw_lab_broker/Scouting-Reports/intel_scout_1_122000.txt
 
 ## Top distributors (v2)
-- `vai_passive_income_pipeline.txt` (score 4) - /storage/ED7B-AD5A/root_2026/vai_passive_income_pipeline.txt
-- `vai_passive_income_pipeline.txt` (score 4) - /storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/vai_passive_income_pipeline.txt
+- `vai_passive_income_pipeline.txt` (score 4) - /sdcard/root_2026/vai_passive_income_pipeline.txt
+- `vai_passive_income_pipeline.txt` (score 4) - /sdcard/root_2026/zeroclaw_lab_broker/vai_passive_income_pipeline.txt
 - `passive_income_swarm` (score 3) - /sdcard/RECOVERY_ZONE/zeroclaw_marketplace_final/passive_income_swarm
 - `marketplace.json` (score 2) - ~/.understand-anything/repo/.claude-plugin/marketplace.json
 - `marketplace.json` (score 2) - ~/agents/.agents/plugins/marketplace.json

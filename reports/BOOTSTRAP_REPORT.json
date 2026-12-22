@@ -24,12 +24,12 @@
       "hits": 0
     },
     {
-      "root": "/storage/ED7B-AD5A/r26",
+      "root": "/sdcard/r26",
       "exists": true,
       "hits": 320
     },
     {
-      "root": "/storage/ED7B-AD5A/root_2026",
+      "root": "/sdcard/root_2026",
       "exists": true,
       "hits": 187
     }
@@ -38,7 +38,7 @@
     "/data/data/com.termux/files/home/ChronoScouts",
     "/data/data/com.termux/files/home/ChronoScouts-v3",
     "/storage/emulated/0/RootBase/chronoscouts",
-    "/storage/ED7B-AD5A/r26/ChronoScouts"
+    "/sdcard/r26/ChronoScouts"
   ],
   "scraper_run_rc": 0,
   "bashrc": "appended",

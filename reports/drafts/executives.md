@@ -12,21 +12,21 @@ Generated: 2026-12-14T02:02:53.777149+00:00
 ## Top assets (deduped by name)
 | Score | Asset | Capabilities | Path |
 |---|---|---|---|
-| 3 | `business_scout.json` | scout_engine | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/business_scout.json` |
-| 3 | `capitulation_prediction_engine.json` | predictive_modeling, market_simulation | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/capitulation_prediction_engine.json` |
-| 3 | `market_scout.json` | scout_engine | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/market_scout.json` |
-| 3 | `passive_income_swarm.json` | passive_income_pipeline, swarm_orchestration | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/passive_income_swarm.json` |
-| 3 | `predictive_market_scout.json` | predictive_modeling, scout_engine | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/predictive_market_scout.json` |
-| 3 | `swarm_token_economist.json` | swarm_orchestration | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_quarantine/swarm_token_economist.json` |
-| 3 | `swarm_orchestrator.py` | swarm_orchestration | `/storage/ED7B-AD5A/root_2026/Android-Orchestration/swarm_orchestrator.py` |
+| 3 | `business_scout.json` | scout_engine | `/sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/business_scout.json` |
+| 3 | `capitulation_prediction_engine.json` | predictive_modeling, market_simulation | `/sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/capitulation_prediction_engine.json` |
+| 3 | `market_scout.json` | scout_engine | `/sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/market_scout.json` |
+| 3 | `passive_income_swarm.json` | passive_income_pipeline, swarm_orchestration | `/sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/passive_income_swarm.json` |
+| 3 | `predictive_market_scout.json` | predictive_modeling, scout_engine | `/sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/predictive_market_scout.json` |
+| 3 | `swarm_token_economist.json` | swarm_orchestration | `/sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_quarantine/swarm_token_economist.json` |
+| 3 | `swarm_orchestrator.py` | swarm_orchestration | `/sdcard/root_2026/Android-Orchestration/swarm_orchestrator.py` |
 | 2 | `swarm-orchestrator` | swarm_orchestration | `~/.agents/swarm-orchestrator` |
 | 2 | `swarm-config.json` | swarm_orchestration | `~/.agents/swarm-orchestrator/orchestration/swarm-config.json` |
 | 2 | `swarm-orchestrator.skill` | swarm_orchestration | `~/swarm-orchestrator.skill` |
-| 2 | `income_summary.json` | passive_income_pipeline | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/Mrs-Higgins-Saas/MrsHiggins_Unified/income_summary.json` |
-| 2 | `scout.py` | scout_engine | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/Mrs-Higgins-Saas/MrsHiggins_Unified/scout.py` |
-| 2 | `scout_leads.json` | scout_engine | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/scout_leads.json` |
-| 2 | `c0b8b428ad3c_swarm_orchestrator.py` | swarm_orchestration | `/storage/ED7B-AD5A/r26/Whr-A9-verification/by_hash/c0b8b428ad3c_swarm_orchestrator.py` |
-| 2 | `swarm_dashboard.sh` | swarm_orchestration | `/storage/ED7B-AD5A/r26/swarm_project/swarm_dashboard.sh` |
+| 2 | `income_summary.json` | passive_income_pipeline | `/sdcard/r26/Mrs-Higgins-SaaS/Mrs-Higgins-Saas/MrsHiggins_Unified/income_summary.json` |
+| 2 | `scout.py` | scout_engine | `/sdcard/r26/Mrs-Higgins-SaaS/Mrs-Higgins-Saas/MrsHiggins_Unified/scout.py` |
+| 2 | `scout_leads.json` | scout_engine | `/sdcard/r26/Mrs-Higgins-SaaS/saas_packages/scout_leads.json` |
+| 2 | `c0b8b428ad3c_swarm_orchestrator.py` | swarm_orchestration | `/sdcard/r26/Whr-A9-verification/by_hash/c0b8b428ad3c_swarm_orchestrator.py` |
+| 2 | `swarm_dashboard.sh` | swarm_orchestration | `/sdcard/r26/swarm_project/swarm_dashboard.sh` |
 
 ## Draft copy A — short (HN/Reddit-style, manual post only)
 

@@ -204,8 +204,8 @@ EXCLUDE = {".git", "node_modules", "__pycache__", ".cache", ".venv", "venv", ".l
 def find_candidates():
     roots = [(HOME, 4), (pathlib.Path("/storage/emulated/0/RECOVERY_ZONE"), 3),
              (pathlib.Path("/storage/emulated/0/RootBase"), 3),
-             (pathlib.Path("/storage/ED7B-AD5A/r26"), 3),
-             (pathlib.Path("/storage/ED7B-AD5A/root_2026"), 3)]
+             (pathlib.Path("/sdcard/r26"), 3),
+             (pathlib.Path("/sdcard/root_2026"), 3)]
     found, walked = [], 0
     for root, maxd in roots:
         if not root.exists():

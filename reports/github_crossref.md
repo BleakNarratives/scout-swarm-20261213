@@ -24,11 +24,11 @@ Source: `gh repo list BleakNarratives --limit 200` (public only). Local side: 1,
 | [a9-Implore](https://github.com/BleakNarratives/a9-Implore) | exact-name | ~/a9-Implore |
 | [kindred_staging](https://github.com/BleakNarratives/kindred_staging) | exact-name | ~/kindred_staging |
 | [code-city](https://github.com/BleakNarratives/code-city) | exact-name | ~/CodeCity |
-| [passive-income-swarm](https://github.com/BleakNarratives/passive-income-swarm) | exact-name | ~/passive_income_swarm<br>/storage/ED7B-AD5A/root_2026/Mrs-Higgins/passive_income_swarm<br>/storage/ED7B-AD5A/root_2026/passive_income_swarm |
+| [passive-income-swarm](https://github.com/BleakNarratives/passive-income-swarm) | exact-name | ~/passive_income_swarm<br>/sdcard/root_2026/Mrs-Higgins/passive_income_swarm<br>/sdcard/root_2026/passive_income_swarm |
 | [Agentic-Almanac](https://github.com/BleakNarratives/Agentic-Almanac) | substring | ~/@<br>~/~ |
 | [Vigil](https://github.com/BleakNarratives/Vigil) | substring | ~/@<br>~/~ |
 | [valet-harvester](https://github.com/BleakNarratives/valet-harvester) | exact-name | ~/valet-harvester |
-| [passive_income_swarm](https://github.com/BleakNarratives/passive_income_swarm) | exact-name | ~/passive_income_swarm<br>/storage/ED7B-AD5A/root_2026/Mrs-Higgins/passive_income_swarm<br>/storage/ED7B-AD5A/root_2026/passive_income_swarm |
+| [passive_income_swarm](https://github.com/BleakNarratives/passive_income_swarm) | exact-name | ~/passive_income_swarm<br>/sdcard/root_2026/Mrs-Higgins/passive_income_swarm<br>/sdcard/root_2026/passive_income_swarm |
 | [RepoSherpa](https://github.com/BleakNarratives/RepoSherpa) | exact-name | ~/RepoSherpa |
 | [ShipWrekD-OS-Syntax-AI-Driven-IDE](https://github.com/BleakNarratives/ShipWrekD-OS-Syntax-AI-Driven-IDE) | substring | ~/@<br>~/~ |
 | [termux-telegram-worker](https://github.com/BleakNarratives/termux-telegram-worker) | exact-name | ~/termux-telegram-worker |
@@ -64,7 +64,7 @@ Source: `gh repo list BleakNarratives --limit 200` (public only). Local side: 1,
 | [mrs-higgins-a9](https://github.com/BleakNarratives/mrs-higgins-a9) | substring | ~/@<br>~/~ |
 | [mrs-higgins-chromebook](https://github.com/BleakNarratives/mrs-higgins-chromebook) | substring | ~/@<br>~/~ |
 | [a9-codex-grapher](https://github.com/BleakNarratives/a9-codex-grapher) | substring | ~/@<br>~/~ |
-| [Swarmulacrum](https://github.com/BleakNarratives/Swarmulacrum) | exact-name | /storage/ED7B-AD5A/r26/Swarmulacrum |
+| [Swarmulacrum](https://github.com/BleakNarratives/Swarmulacrum) | exact-name | /sdcard/r26/Swarmulacrum |
 | [vertical_local](https://github.com/BleakNarratives/vertical_local) | exact-name | ~/vertical_local |
 | [Kronos-Scouts](https://github.com/BleakNarratives/Kronos-Scouts) | exact-name | ~/Kronos-Scouts |
 | [Print-Hello-Work](https://github.com/BleakNarratives/Print-Hello-Work) | substring | ~/@<br>~/~ |
@@ -123,7 +123,7 @@ Source: `gh repo list BleakNarratives --limit 200` (public only). Local side: 1,
 | [askhole-cli](https://github.com/BleakNarratives/askhole-cli) | substring | ~/@<br>~/~ |
 | [Tracer](https://github.com/BleakNarratives/Tracer) | substring | ~/@<br>~/~ |
 | [modmind-shell](https://github.com/BleakNarratives/modmind-shell) | substring | ~/.modmind<br>~/ModMind<br>~/modmind |
-| [ZeroClaw-OSINT-Marketplace](https://github.com/BleakNarratives/ZeroClaw-OSINT-Marketplace) | exact-name | /storage/ED7B-AD5A/root_2026/ZeroClaw-OSINT-Marketplace<br>/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/ZeroClaw-OSINT-Marketplace |
+| [ZeroClaw-OSINT-Marketplace](https://github.com/BleakNarratives/ZeroClaw-OSINT-Marketplace) | exact-name | /sdcard/root_2026/ZeroClaw-OSINT-Marketplace<br>/sdcard/root_2026/zeroclaw_lab_broker/ZeroClaw-OSINT-Marketplace |
 | [Automation-DNA](https://github.com/BleakNarratives/Automation-DNA) | substring | ~/@<br>~/~ |
 | [odds-of-the-gods](https://github.com/BleakNarratives/odds-of-the-gods) | substring | ~/@<br>~/~ |
 | [crown-jules](https://github.com/BleakNarratives/crown-jules) | substring | ~/@<br>~/~ |
@@ -138,7 +138,7 @@ Source: `gh repo list BleakNarratives --limit 200` (public only). Local side: 1,
 | [goose-mobile-foxwood-academy](https://github.com/BleakNarratives/goose-mobile-foxwood-academy) | substring | ~/@<br>~/~ |
 | [are_n_dee](https://github.com/BleakNarratives/are_n_dee) | substring | ~/@<br>~/~ |
 | [benefinder](https://github.com/BleakNarratives/benefinder) | substring | ~/@<br>~/~ |
-| [Vertical-AI](https://github.com/BleakNarratives/Vertical-AI) | substring | /storage/ED7B-AD5A/root_2026/directive_how_do_we_get_vertical_ai_and_openclaw_integrated_into_code_city,_get_code_city_online,_then_use_it_as_a_base_of_operations_for_the_orchestrator_to_leverage_the_various_ai_driven_agentic_swarms_that_we_have_created.md<br>/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/directive_how_do_we_get_vertical_ai_and_openclaw_integrated_into_code_city,_get_code_city_online,_then_use_it_as_a_base_of_operations_for_the_orchestrator_to_leverage_the_various_ai_driven_agentic_swarms_that_we_have_created.md |
+| [Vertical-AI](https://github.com/BleakNarratives/Vertical-AI) | substring | /sdcard/root_2026/directive_how_do_we_get_vertical_ai_and_openclaw_integrated_into_code_city,_get_code_city_online,_then_use_it_as_a_base_of_operations_for_the_orchestrator_to_leverage_the_various_ai_driven_agentic_swarms_that_we_have_created.md<br>/sdcard/root_2026/zeroclaw_lab_broker/directive_how_do_we_get_vertical_ai_and_openclaw_integrated_into_code_city,_get_code_city_online,_then_use_it_as_a_base_of_operations_for_the_orchestrator_to_leverage_the_various_ai_driven_agentic_swarms_that_we_have_created.md |
 | [Kick-Rock](https://github.com/BleakNarratives/Kick-Rock) | substring | ~/@<br>~/~ |
 | [ModMind-Hub](https://github.com/BleakNarratives/ModMind-Hub) | substring | ~/.modmind<br>~/ModMind<br>~/modmind |
 | [ModMind-GlassRing-and-Company](https://github.com/BleakNarratives/ModMind-GlassRing-and-Company) | substring | ~/.modmind<br>~/ModMind<br>~/modmind |
@@ -175,11 +175,11 @@ Source: `gh repo list BleakNarratives --limit 200` (public only). Local side: 1,
 
 ## Top local scout assets with no repo name-match (sample)
 
-- `/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports`
-- `/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Pitch-Scouting-Reports`
-- `/storage/ED7B-AD5A/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}`
-- `/storage/ED7B-AD5A/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}`
-- `/storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}`
+- `/sdcard/root_2026/Pitch-Scouting-Reports`
+- `/sdcard/root_2026/zeroclaw_lab_broker/Pitch-Scouting-Reports`
+- `/sdcard/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}`
+- `/sdcard/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}`
+- `/sdcard/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}`
 - `~/.agents/skills/scout-oracle-navigator`
 - `~/.agents/swarm-orchestrator`
 - `~/.bob/skills/scout-oracle-navigator`

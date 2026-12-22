@@ -12,7 +12,7 @@ Generated: 2026-12-14T02:02:53.777149+00:00
 ## Top assets (deduped by name)
 | Score | Asset | Capabilities | Path |
 |---|---|---|---|
-| 4 | `{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` | predictive_modeling, market_simulation | `/storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` |
+| 4 | `{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` | predictive_modeling, market_simulation | `/sdcard/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` |
 | 3 | `chronoscouts` | predictive_modeling, scout_engine | `~/ChronoScouts-v3/chronoscouts` |
 | 3 | `market_signals.json` | predictive_modeling, scout_engine | `~/ChronoScouts/fixtures/market_signals.json` |
 | 3 | `run_chronoscouts.sh` | predictive_modeling, scout_engine | `~/ChronoScouts/run_chronoscouts.sh` |

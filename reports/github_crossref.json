@@ -59,8 +59,8 @@
         "/data/data/com.termux/files/home/ChronoScouts",
         "/data/data/com.termux/files/home/ChronoScouts-v3/chronoscouts",
         "/data/data/com.termux/files/home/Chronoscouts",
-        "/storage/ED7B-AD5A/r26/ChronoScouts",
-        "/storage/ED7B-AD5A/r26/RootBase/chronoscouts"
+        "/sdcard/r26/ChronoScouts",
+        "/sdcard/r26/RootBase/chronoscouts"
       ]
     },
     {
@@ -203,9 +203,9 @@
       "match_type": "exact-name",
       "local_paths": [
         "/data/data/com.termux/files/home/passive_income_swarm",
-        "/storage/ED7B-AD5A/root_2026/Mrs-Higgins/passive_income_swarm",
-        "/storage/ED7B-AD5A/root_2026/passive_income_swarm",
-        "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Mrs-Higgins/passive_income_swarm",
+        "/sdcard/root_2026/Mrs-Higgins/passive_income_swarm",
+        "/sdcard/root_2026/passive_income_swarm",
+        "/sdcard/root_2026/zeroclaw_lab_broker/Mrs-Higgins/passive_income_swarm",
         "/storage/emulated/0/RECOVERY_ZONE/passive_income_swarm"
       ]
     },
@@ -249,9 +249,9 @@
       "match_type": "exact-name",
       "local_paths": [
         "/data/data/com.termux/files/home/passive_income_swarm",
-        "/storage/ED7B-AD5A/root_2026/Mrs-Higgins/passive_income_swarm",
-        "/storage/ED7B-AD5A/root_2026/passive_income_swarm",
-        "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Mrs-Higgins/passive_income_swarm",
+        "/sdcard/root_2026/Mrs-Higgins/passive_income_swarm",
+        "/sdcard/root_2026/passive_income_swarm",
+        "/sdcard/root_2026/zeroclaw_lab_broker/Mrs-Higgins/passive_income_swarm",
         "/storage/emulated/0/RECOVERY_ZONE/passive_income_swarm"
       ]
     },
@@ -644,7 +644,7 @@
       "updatedAt": "2026-10-16T01:02:47Z",
       "match_type": "exact-name",
       "local_paths": [
-        "/storage/ED7B-AD5A/r26/Swarmulacrum"
+        "/sdcard/r26/Swarmulacrum"
       ]
     },
     {
@@ -1280,8 +1280,8 @@
       "updatedAt": "2026-06-10T03:16:45Z",
       "match_type": "exact-name",
       "local_paths": [
-        "/storage/ED7B-AD5A/root_2026/ZeroClaw-OSINT-Marketplace",
-        "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/ZeroClaw-OSINT-Marketplace"
+        "/sdcard/root_2026/ZeroClaw-OSINT-Marketplace",
+        "/sdcard/root_2026/zeroclaw_lab_broker/ZeroClaw-OSINT-Marketplace"
       ]
     },
     {
@@ -1441,8 +1441,8 @@
       "updatedAt": "2026-06-16T10:30:19Z",
       "match_type": "substring",
       "local_paths": [
-        "/storage/ED7B-AD5A/root_2026/directive_how_do_we_get_vertical_ai_and_openclaw_integrated_into_code_city,_get_code_city_online,_then_use_it_as_a_base_of_operations_for_the_orchestrator_to_leverage_the_various_ai_driven_agentic_swarms_that_we_have_created.md",
-        "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/directive_how_do_we_get_vertical_ai_and_openclaw_integrated_into_code_city,_get_code_city_online,_then_use_it_as_a_base_of_operations_for_the_orchestrator_to_leverage_the_various_ai_driven_agentic_swarms_that_we_have_created.md"
+        "/sdcard/root_2026/directive_how_do_we_get_vertical_ai_and_openclaw_integrated_into_code_city,_get_code_city_online,_then_use_it_as_a_base_of_operations_for_the_orchestrator_to_leverage_the_various_ai_driven_agentic_swarms_that_we_have_created.md",
+        "/sdcard/root_2026/zeroclaw_lab_broker/directive_how_do_we_get_vertical_ai_and_openclaw_integrated_into_code_city,_get_code_city_online,_then_use_it_as_a_base_of_operations_for_the_orchestrator_to_leverage_the_various_ai_driven_agentic_swarms_that_we_have_created.md"
       ]
     },
     {
@@ -1745,11 +1745,11 @@
     }
   ],
   "local_top_no_repo_sample": [
-    "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports",
-    "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Pitch-Scouting-Reports",
-    "/storage/ED7B-AD5A/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
-    "/storage/ED7B-AD5A/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
-    "/storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+    "/sdcard/root_2026/Pitch-Scouting-Reports",
+    "/sdcard/root_2026/zeroclaw_lab_broker/Pitch-Scouting-Reports",
+    "/sdcard/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+    "/sdcard/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+    "/sdcard/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
     "/data/data/com.termux/files/home/.agents/skills/scout-oracle-navigator",
     "/data/data/com.termux/files/home/.agents/swarm-orchestrator",
     "/data/data/com.termux/files/home/.bob/skills/scout-oracle-navigator",
@@ -1766,10 +1766,10 @@
     "/storage/emulated/0/RECOVERY_ZONE/zeroclaw_marketplace_final",
     "/storage/emulated/0/RECOVERY_ZONE/zeroclaw_marketplace_final/passive_income_swarm/marketing",
     "/storage/emulated/0/RootBase/zeroclaw_marketplace_final",
-    "/storage/ED7B-AD5A/r26/Market-Prediction-Engine",
-    "/storage/ED7B-AD5A/r26/market-sim-engine",
-    "/storage/ED7B-AD5A/root_2026/project_incubator (1)/openclaw_market_signals",
-    "/storage/ED7B-AD5A/root_2026/project_incubator/openclaw_market_signals"
+    "/sdcard/r26/Market-Prediction-Engine",
+    "/sdcard/r26/market-sim-engine",
+    "/sdcard/root_2026/project_incubator (1)/openclaw_market_signals",
+    "/sdcard/root_2026/project_incubator/openclaw_market_signals"
   ],
   "gh_error": ""
 }

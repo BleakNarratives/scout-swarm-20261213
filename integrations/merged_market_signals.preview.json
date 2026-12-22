@@ -234,7 +234,7 @@
     "ticker": "AUDIENCE:PORTFOLIO_MANAGERS",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange} | score=4 | caps=predictive_modeling,market_simulation | /storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+    "summary": "{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange} | score=4 | caps=predictive_modeling,market_simulation | /sdcard/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
     "signals": [
       "predictive_modeling",
       "market_simulation",
@@ -363,7 +363,7 @@
     "ticker": "AUDIENCE:EXECUTIVES",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "business_scout.json | score=3 | caps=scout_engine | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/business_scout.json",
+    "summary": "business_scout.json | score=3 | caps=scout_engine | /sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/business_scout.json",
     "signals": [
       "scout_engine",
       "primary:executives"
@@ -375,7 +375,7 @@
     "ticker": "AUDIENCE:EXECUTIVES",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "capitulation_prediction_engine.json | score=3 | caps=predictive_modeling,market_simulation | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/capitulation_prediction_engine.json",
+    "summary": "capitulation_prediction_engine.json | score=3 | caps=predictive_modeling,market_simulation | /sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/capitulation_prediction_engine.json",
     "signals": [
       "predictive_modeling",
       "market_simulation",
@@ -388,7 +388,7 @@
     "ticker": "AUDIENCE:EXECUTIVES",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "market_scout.json | score=3 | caps=scout_engine | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/market_scout.json",
+    "summary": "market_scout.json | score=3 | caps=scout_engine | /sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/market_scout.json",
     "signals": [
       "scout_engine",
       "primary:executives"
@@ -400,7 +400,7 @@
     "ticker": "AUDIENCE:EXECUTIVES",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "passive_income_swarm.json | score=3 | caps=passive_income_pipeline,swarm_orchestration | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/passive_income_swarm.json",
+    "summary": "passive_income_swarm.json | score=3 | caps=passive_income_pipeline,swarm_orchestration | /sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/passive_income_swarm.json",
     "signals": [
       "passive_income_pipeline",
       "swarm_orchestration",
@@ -413,7 +413,7 @@
     "ticker": "AUDIENCE:EXECUTIVES",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "predictive_market_scout.json | score=3 | caps=predictive_modeling,scout_engine | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/predictive_market_scout.json",
+    "summary": "predictive_market_scout.json | score=3 | caps=predictive_modeling,scout_engine | /sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/predictive_market_scout.json",
     "signals": [
       "predictive_modeling",
       "scout_engine",
@@ -426,7 +426,7 @@
     "ticker": "AUDIENCE:EXECUTIVES",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "swarm_token_economist.json | score=3 | caps=swarm_orchestration | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_quarantine/swarm_token_economist.json",
+    "summary": "swarm_token_economist.json | score=3 | caps=swarm_orchestration | /sdcard/r26/Mrs-Higgins-SaaS/saas_packages/saas_quarantine/swarm_token_economist.json",
     "signals": [
       "swarm_orchestration",
       "primary:executives"
@@ -438,7 +438,7 @@
     "ticker": "AUDIENCE:EXECUTIVES",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "swarm_orchestrator.py | score=3 | caps=swarm_orchestration | /storage/ED7B-AD5A/root_2026/Android-Orchestration/swarm_orchestrator.py",
+    "summary": "swarm_orchestrator.py | score=3 | caps=swarm_orchestration | /sdcard/root_2026/Android-Orchestration/swarm_orchestrator.py",
     "signals": [
       "swarm_orchestration",
       "primary:executives"
@@ -486,7 +486,7 @@
     "ticker": "AUDIENCE:ANGEL_INVESTORS",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "Pitch-Scouting-Reports | score=4 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports",
+    "summary": "Pitch-Scouting-Reports | score=4 | caps=scout_engine | /sdcard/root_2026/Pitch-Scouting-Reports",
     "signals": [
       "scout_engine",
       "primary:angel_investors"
@@ -522,7 +522,7 @@
     "ticker": "AUDIENCE:ANGEL_INVESTORS",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "Scouting-Reports | score=2 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports",
+    "summary": "Scouting-Reports | score=2 | caps=scout_engine | /sdcard/root_2026/Scouting-Reports",
     "signals": [
       "scout_engine",
       "primary:angel_investors"
@@ -545,7 +545,7 @@
     "ticker": "AUDIENCE:ANGEL_INVESTORS",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "intel_scout_0_121959.txt | score=1 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_0_121959.txt",
+    "summary": "intel_scout_0_121959.txt | score=1 | caps=scout_engine | /sdcard/root_2026/Scouting-Reports/intel_scout_0_121959.txt",
     "signals": [
       "scout_engine",
       "primary:angel_investors"
@@ -557,7 +557,7 @@
     "ticker": "AUDIENCE:ANGEL_INVESTORS",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "intel_scout_1_122000.txt | score=1 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_1_122000.txt",
+    "summary": "intel_scout_1_122000.txt | score=1 | caps=scout_engine | /sdcard/root_2026/Scouting-Reports/intel_scout_1_122000.txt",
     "signals": [
       "scout_engine",
       "primary:angel_investors"
@@ -569,7 +569,7 @@
     "ticker": "AUDIENCE:ANGEL_INVESTORS",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "intel_scout_2_122001.txt | score=1 | caps=scout_engine | /storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_2_122001.txt",
+    "summary": "intel_scout_2_122001.txt | score=1 | caps=scout_engine | /sdcard/root_2026/Scouting-Reports/intel_scout_2_122001.txt",
     "signals": [
       "scout_engine",
       "primary:angel_investors"
@@ -581,7 +581,7 @@
     "ticker": "AUDIENCE:DISTRIBUTORS",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "vai_passive_income_pipeline.txt | score=4 | caps=passive_income_pipeline | /storage/ED7B-AD5A/root_2026/vai_passive_income_pipeline.txt",
+    "summary": "vai_passive_income_pipeline.txt | score=4 | caps=passive_income_pipeline | /sdcard/root_2026/vai_passive_income_pipeline.txt",
     "signals": [
       "passive_income_pipeline",
       "primary:distributors"
@@ -652,7 +652,7 @@
     "ticker": "AUDIENCE:DISTRIBUTORS",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "claude_plugins_marketplace.md | score=2 | caps= | /storage/ED7B-AD5A/r26/Loosies/claude_plugins_marketplace.md",
+    "summary": "claude_plugins_marketplace.md | score=2 | caps= | /sdcard/r26/Loosies/claude_plugins_marketplace.md",
     "signals": [
       "primary:distributors"
     ],
@@ -663,7 +663,7 @@
     "ticker": "AUDIENCE:DISTRIBUTORS",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "passive_income_swarm.json | score=2 | caps=passive_income_pipeline,swarm_orchestration | /storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/passive_income_swarm.json",
+    "summary": "passive_income_swarm.json | score=2 | caps=passive_income_pipeline,swarm_orchestration | /sdcard/r26/Mrs-Higgins-SaaS/saas_packages/passive_income_swarm.json",
     "signals": [
       "passive_income_pipeline",
       "swarm_orchestration",
@@ -676,7 +676,7 @@
     "ticker": "AUDIENCE:DISTRIBUTORS",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "50d54e295637_marketplace.html | score=2 | caps= | /storage/ED7B-AD5A/r26/Whr-A9-verification/by_hash/50d54e295637_marketplace.html",
+    "summary": "50d54e295637_marketplace.html | score=2 | caps= | /sdcard/r26/Whr-A9-verification/by_hash/50d54e295637_marketplace.html",
     "signals": [
       "primary:distributors"
     ],
@@ -687,7 +687,7 @@
     "ticker": "AUDIENCE:DISTRIBUTORS",
     "scout_type": "audience_intel",
     "severity": "INFO",
-    "summary": "c48b5640778f_claude_plugins_marketplace.md | score=2 | caps= | /storage/ED7B-AD5A/r26/Whr-A9-verification/by_hash/c48b5640778f_claude_plugins_marketplace.md",
+    "summary": "c48b5640778f_claude_plugins_marketplace.md | score=2 | caps= | /sdcard/r26/Whr-A9-verification/by_hash/c48b5640778f_claude_plugins_marketplace.md",
     "signals": [
       "primary:distributors"
     ],

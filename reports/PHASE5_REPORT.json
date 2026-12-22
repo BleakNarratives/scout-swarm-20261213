@@ -67,7 +67,7 @@
     },
     "first_send_regenerated": false,
     "pitch_publish": {
-      "source": "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports",
+      "source": "/sdcard/root_2026/Pitch-Scouting-Reports",
       "staging": "/data/data/com.termux/files/home/pitch-scouting-reports-publish",
       "source_exists": true,
       "repo_view_before_rc": 0,

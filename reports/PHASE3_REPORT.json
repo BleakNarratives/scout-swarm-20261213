@@ -11,11 +11,11 @@
       "app"
     ],
     "local_top_no_repo_sample": [
-      "/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports",
-      "/storage/ED7B-AD5A/root_2026/zeroclaw_lab_broker/Pitch-Scouting-Reports",
-      "/storage/ED7B-AD5A/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
-      "/storage/ED7B-AD5A/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
-      "/storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/sdcard/root_2026/Pitch-Scouting-Reports",
+      "/sdcard/root_2026/zeroclaw_lab_broker/Pitch-Scouting-Reports",
+      "/sdcard/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/sdcard/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/sdcard/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
       "/data/data/com.termux/files/home/.agents/skills/scout-oracle-navigator",
       "/data/data/com.termux/files/home/.agents/swarm-orchestrator",
       "/data/data/com.termux/files/home/.bob/skills/scout-oracle-navigator",
@@ -26,13 +26,13 @@
     "paas_candidates": [
       "/data/data/com.termux/files/home/PAAS_CORE",
       "/data/data/com.termux/files/home/market-sim-engine",
-      "/storage/ED7B-AD5A/r26/market-sim-engine",
-      "/storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
-      "/storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/simulation_foundry",
-      "/storage/ED7B-AD5A/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
-      "/storage/ED7B-AD5A/root_2026/project_incubator/simulation_foundry",
-      "/storage/ED7B-AD5A/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
-      "/storage/ED7B-AD5A/root_2026/project_incubator (1)/simulation_foundry"
+      "/sdcard/r26/market-sim-engine",
+      "/sdcard/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/sdcard/root_2026/Terminal-Root/project_incubator/simulation_foundry",
+      "/sdcard/root_2026/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/sdcard/root_2026/project_incubator/simulation_foundry",
+      "/sdcard/root_2026/project_incubator (1)/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}",
+      "/sdcard/root_2026/project_incubator (1)/simulation_foundry"
     ],
     "paas_dirs_walked": 7130,
     "paas_primary": "/data/data/com.termux/files/home/PAAS_CORE",

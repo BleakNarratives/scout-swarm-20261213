@@ -123,9 +123,9 @@ SECRET_PATTERNS = {
     "credit_card_like": re.compile(r"\b(?:\d{4}[ \-]){3}\d{4}\b"),
 }
 CANDIDATES = {
-    "Pitch-Scouting-Reports": pathlib.Path("/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports"),
-    "project_incubator": pathlib.Path("/storage/ED7B-AD5A/root_2026/project_incubator"),
-    "simulation_foundry": pathlib.Path("/storage/ED7B-AD5A/root_2026/project_incubator/simulation_foundry"),
+    "Pitch-Scouting-Reports": pathlib.Path("/sdcard/root_2026/Pitch-Scouting-Reports"),
+    "project_incubator": pathlib.Path("/sdcard/root_2026/project_incubator"),
+    "simulation_foundry": pathlib.Path("/sdcard/root_2026/project_incubator/simulation_foundry"),
 }
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".cache"}
 MAX_FILES, MAX_BYTES = 400, 2_000_000
