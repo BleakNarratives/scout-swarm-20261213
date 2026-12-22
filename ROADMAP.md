@@ -2,7 +2,7 @@
 
 ## Phase 0 — Recon (2026-12-13) ✅
 - [x] Inventory all six roots (depth≤3): 1111 scout/market/swarm hits → `inventory/scout_snippets.md`
-- [x] Correct ChronoScouts location myth (no `/storage/emulated/0/ChronoScouts`)
+- [x] Correct ChronoScouts location myth (no `/sdcard/ChronoScouts`)
 - [x] Phase 0 read-only social scraper: HN + Reddit RSS + public RSS → `logs/`
 - [x] Project scaffold + README/ROADMAP + initial GitHub push
 - [x] Tag snippets by audience (v2 word-boundary): PM 116 / execs 252 / angels 13 / distributors 74 / general 708

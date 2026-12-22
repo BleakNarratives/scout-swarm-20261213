@@ -13,20 +13,20 @@ Generated: 2026-12-14T02:02:53.777149+00:00
 | Score | Asset | Capabilities | Path |
 |---|---|---|---|
 | 4 | `vai_passive_income_pipeline.txt` | passive_income_pipeline | `/storage/ED7B-AD5A/root_2026/vai_passive_income_pipeline.txt` |
-| 3 | `passive_income_swarm` | passive_income_pipeline, swarm_orchestration | `/storage/emulated/0/RECOVERY_ZONE/zeroclaw_marketplace_final/passive_income_swarm` |
-| 2 | `marketplace.json` |  | `/data/data/com.termux/files/home/.understand-anything/repo/.claude-plugin/marketplace.json` |
-| 2 | `marketplace.html` |  | `/data/data/com.termux/files/home/Loosies/marketplace.html` |
-| 2 | `passive_income_swarm-20261108-165144` | passive_income_pipeline, swarm_orchestration | `/data/data/com.termux/files/home/passive_income_swarm-20261108-165144` |
-| 2 | `zeroclaw_marketplace_final` |  | `/data/data/com.termux/files/home/zeroclaw_marketplace_final` |
+| 3 | `passive_income_swarm` | passive_income_pipeline, swarm_orchestration | `/sdcard/RECOVERY_ZONE/zeroclaw_marketplace_final/passive_income_swarm` |
+| 2 | `marketplace.json` |  | `~/.understand-anything/repo/.claude-plugin/marketplace.json` |
+| 2 | `marketplace.html` |  | `~/Loosies/marketplace.html` |
+| 2 | `passive_income_swarm-20261108-165144` | passive_income_pipeline, swarm_orchestration | `~/passive_income_swarm-20261108-165144` |
+| 2 | `zeroclaw_marketplace_final` |  | `~/zeroclaw_marketplace_final` |
 | 2 | `claude_plugins_marketplace.md` |  | `/storage/ED7B-AD5A/r26/Loosies/claude_plugins_marketplace.md` |
 | 2 | `passive_income_swarm.json` | passive_income_pipeline, swarm_orchestration | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/passive_income_swarm.json` |
 | 2 | `50d54e295637_marketplace.html` |  | `/storage/ED7B-AD5A/r26/Whr-A9-verification/by_hash/50d54e295637_marketplace.html` |
 | 2 | `c48b5640778f_claude_plugins_marketplace.md` |  | `/storage/ED7B-AD5A/r26/Whr-A9-verification/by_hash/c48b5640778f_claude_plugins_marketplace.md` |
 | 2 | `ZeroClaw-OSINT-Marketplace` |  | `/storage/ED7B-AD5A/root_2026/ZeroClaw-OSINT-Marketplace` |
 | 2 | `marketplace.html_1769177828.snapshot` |  | `/storage/ED7B-AD5A/root_2026/terminal_monitor/snapshots/marketplace.html_1769177828.snapshot` |
-| 2 | `distributed-swarm-fabric-blueprint.md` | passive_income_pipeline, swarm_orchestration | `/storage/emulated/0/RECOVERY_ZONE/docs/recovered_plans/distributed-swarm-fabric-blueprint.md` |
-| 2 | `LAUNCH_SWARM.sh` | passive_income_pipeline, swarm_orchestration | `/storage/emulated/0/RECOVERY_ZONE/zeroclaw_marketplace_final/passive_income_swarm/LAUNCH_SWARM.sh` |
-| 2 | `swarm_launcher.log` | passive_income_pipeline, swarm_orchestration | `/storage/emulated/0/RECOVERY_ZONE/zeroclaw_marketplace_final/passive_income_swarm/logs/swarm_launcher.log` |
+| 2 | `distributed-swarm-fabric-blueprint.md` | passive_income_pipeline, swarm_orchestration | `/sdcard/RECOVERY_ZONE/docs/recovered_plans/distributed-swarm-fabric-blueprint.md` |
+| 2 | `LAUNCH_SWARM.sh` | passive_income_pipeline, swarm_orchestration | `/sdcard/RECOVERY_ZONE/zeroclaw_marketplace_final/passive_income_swarm/LAUNCH_SWARM.sh` |
+| 2 | `swarm_launcher.log` | passive_income_pipeline, swarm_orchestration | `/sdcard/RECOVERY_ZONE/zeroclaw_marketplace_final/passive_income_swarm/logs/swarm_launcher.log` |
 
 ## Draft copy A — short (HN/Reddit-style, manual post only)
 

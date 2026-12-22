@@ -1,6 +1,6 @@
 # Bootstrap Report
 
-- Project: `/data/data/com.termux/files/home/scout-swarm-20261213`
+- Project: `~/scout-swarm-20261213`
 - Scout hits (depth≤3): 1111
 - bashrc: appended | bash_aliases: appended
 - GitHub user: BleakNarratives

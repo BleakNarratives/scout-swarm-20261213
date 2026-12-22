@@ -9,7 +9,7 @@ existing scout snippets across six storage roots (see `inventory/scout_snippets.
 - A consolidation point for ChronoScouts / MarketScout / Kronos-Scouts / passive_income_swarm
   snippets found in `~`, `RECOVERY_ZONE`, `RootBase`, `ED7B-AD5A/r26`, `ED7B-AD5A/root_2026`
   (+ public BleakNarratives GitHub repos, to be cross-referenced in Phase 1).
-- Note: `/storage/emulated/0/ChronoScouts` does **not** exist — ChronoScouts actually lives at
+- Note: `/sdcard/ChronoScouts` does **not** exist — ChronoScouts actually lives at
   `~/ChronoScouts`, `~/ChronoScouts-v3`, `RootBase/chronoscouts`, and `ED7B-AD5A/r26/ChronoScouts`.
 
 ## Phase 0 (now, no approval needed, read-only)

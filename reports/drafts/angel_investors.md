@@ -13,10 +13,10 @@ Generated: 2026-12-14T02:02:53.777149+00:00
 | Score | Asset | Capabilities | Path |
 |---|---|---|---|
 | 4 | `Pitch-Scouting-Reports` | scout_engine | `/storage/ED7B-AD5A/root_2026/Pitch-Scouting-Reports` |
-| 2 | `startup-business-analyst__market-sizing-analysis` |  | `/data/data/com.termux/files/home/agents/skills/startup-business-analyst__market-sizing-analysis` |
-| 2 | `weekly_angel_feed.cron` | scout_engine, swarm_orchestration | `/data/data/com.termux/files/home/scout-swarm-assembly-20261213/crons/weekly_angel_feed.cron` |
+| 2 | `startup-business-analyst__market-sizing-analysis` |  | `~/agents/skills/startup-business-analyst__market-sizing-analysis` |
+| 2 | `weekly_angel_feed.cron` | scout_engine, swarm_orchestration | `~/scout-swarm-assembly-20261213/crons/weekly_angel_feed.cron` |
 | 2 | `Scouting-Reports` | scout_engine | `/storage/ED7B-AD5A/root_2026/Scouting-Reports` |
-| 1 | `market-opportunity.toml` |  | `/data/data/com.termux/files/home/agents/commands/startup-business-analyst/market-opportunity.toml` |
+| 1 | `market-opportunity.toml` |  | `~/agents/commands/startup-business-analyst/market-opportunity.toml` |
 | 1 | `intel_scout_0_121959.txt` | scout_engine | `/storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_0_121959.txt` |
 | 1 | `intel_scout_1_122000.txt` | scout_engine | `/storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_1_122000.txt` |
 | 1 | `intel_scout_2_122001.txt` | scout_engine | `/storage/ED7B-AD5A/root_2026/Scouting-Reports/intel_scout_2_122001.txt` |

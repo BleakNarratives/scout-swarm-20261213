@@ -13,20 +13,20 @@ Generated: 2026-12-14T02:02:53.777149+00:00
 | Score | Asset | Capabilities | Path |
 |---|---|---|---|
 | 4 | `{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` | predictive_modeling, market_simulation | `/storage/ED7B-AD5A/root_2026/Terminal-Root/project_incubator/{openclaw_market_signals,zeroclaw_lab_broker,pattern_atlas,ethics_vault,simulation_foundry,agentic_curriculum_exchange}` |
-| 3 | `chronoscouts` | predictive_modeling, scout_engine | `/data/data/com.termux/files/home/ChronoScouts-v3/chronoscouts` |
-| 3 | `market_signals.json` | predictive_modeling, scout_engine | `/data/data/com.termux/files/home/ChronoScouts/fixtures/market_signals.json` |
-| 3 | `run_chronoscouts.sh` | predictive_modeling, scout_engine | `/data/data/com.termux/files/home/ChronoScouts/run_chronoscouts.sh` |
-| 3 | `run_chronoscouts.sh.bak` | predictive_modeling, scout_engine | `/data/data/com.termux/files/home/ChronoScouts/run_chronoscouts.sh.bak` |
-| 3 | `run_chronoscouts.sh.pre_path.bak` | predictive_modeling, scout_engine | `/data/data/com.termux/files/home/ChronoScouts/run_chronoscouts.sh.pre_path.bak` |
-| 2 | `scout-oracle-navigator` | predictive_modeling, scout_engine | `/data/data/com.termux/files/home/.agents/skills/scout-oracle-navigator` |
-| 2 | `ChronoScouts-v3` | predictive_modeling, scout_engine | `/data/data/com.termux/files/home/ChronoScouts-v3` |
-| 2 | `market_prediction_engine.py` | predictive_modeling, market_simulation | `/data/data/com.termux/files/home/Gospel-A9-Whorl-Staging/Kindred_Core/market_prediction_engine.py` |
-| 2 | `test_prediction.py` | predictive_modeling | `/data/data/com.termux/files/home/Gospel-A9-Whorl-Staging/Kindred_Core/test_prediction.py` |
-| 2 | `Kronos-Scouts` | predictive_modeling, scout_engine | `/data/data/com.termux/files/home/Kronos-Scouts` |
-| 2 | `capitulation_prediction_engine.json` | predictive_modeling, market_simulation | `/data/data/com.termux/files/home/MrsHiggins_Unified/saas_packages/capitulation_prediction_engine.json` |
-| 2 | `predictive_market_scout.json` | predictive_modeling, scout_engine | `/data/data/com.termux/files/home/MrsHiggins_Unified/saas_packages/predictive_market_scout.json` |
-| 2 | `adapter_chronoscouts.py` | predictive_modeling, scout_engine | `/data/data/com.termux/files/home/a9-bmad-workbench-v1/core/adapter_chronoscouts.py` |
-| 2 | `test_adapter_chronoscouts.py` | predictive_modeling, scout_engine | `/data/data/com.termux/files/home/a9-bmad-workbench-v1/core/test_adapter_chronoscouts.py` |
+| 3 | `chronoscouts` | predictive_modeling, scout_engine | `~/ChronoScouts-v3/chronoscouts` |
+| 3 | `market_signals.json` | predictive_modeling, scout_engine | `~/ChronoScouts/fixtures/market_signals.json` |
+| 3 | `run_chronoscouts.sh` | predictive_modeling, scout_engine | `~/ChronoScouts/run_chronoscouts.sh` |
+| 3 | `run_chronoscouts.sh.bak` | predictive_modeling, scout_engine | `~/ChronoScouts/run_chronoscouts.sh.bak` |
+| 3 | `run_chronoscouts.sh.pre_path.bak` | predictive_modeling, scout_engine | `~/ChronoScouts/run_chronoscouts.sh.pre_path.bak` |
+| 2 | `scout-oracle-navigator` | predictive_modeling, scout_engine | `~/.agents/skills/scout-oracle-navigator` |
+| 2 | `ChronoScouts-v3` | predictive_modeling, scout_engine | `~/ChronoScouts-v3` |
+| 2 | `market_prediction_engine.py` | predictive_modeling, market_simulation | `~/Gospel-A9-Whorl-Staging/Kindred_Core/market_prediction_engine.py` |
+| 2 | `test_prediction.py` | predictive_modeling | `~/Gospel-A9-Whorl-Staging/Kindred_Core/test_prediction.py` |
+| 2 | `Kronos-Scouts` | predictive_modeling, scout_engine | `~/Kronos-Scouts` |
+| 2 | `capitulation_prediction_engine.json` | predictive_modeling, market_simulation | `~/MrsHiggins_Unified/saas_packages/capitulation_prediction_engine.json` |
+| 2 | `predictive_market_scout.json` | predictive_modeling, scout_engine | `~/MrsHiggins_Unified/saas_packages/predictive_market_scout.json` |
+| 2 | `adapter_chronoscouts.py` | predictive_modeling, scout_engine | `~/a9-bmad-workbench-v1/core/adapter_chronoscouts.py` |
+| 2 | `test_adapter_chronoscouts.py` | predictive_modeling, scout_engine | `~/a9-bmad-workbench-v1/core/test_adapter_chronoscouts.py` |
 
 ## Draft copy A — short (HN/Reddit-style, manual post only)
 

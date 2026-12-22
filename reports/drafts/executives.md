@@ -19,9 +19,9 @@ Generated: 2026-12-14T02:02:53.777149+00:00
 | 3 | `predictive_market_scout.json` | predictive_modeling, scout_engine | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_packages/predictive_market_scout.json` |
 | 3 | `swarm_token_economist.json` | swarm_orchestration | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/saas_quarantine/swarm_token_economist.json` |
 | 3 | `swarm_orchestrator.py` | swarm_orchestration | `/storage/ED7B-AD5A/root_2026/Android-Orchestration/swarm_orchestrator.py` |
-| 2 | `swarm-orchestrator` | swarm_orchestration | `/data/data/com.termux/files/home/.agents/swarm-orchestrator` |
-| 2 | `swarm-config.json` | swarm_orchestration | `/data/data/com.termux/files/home/.agents/swarm-orchestrator/orchestration/swarm-config.json` |
-| 2 | `swarm-orchestrator.skill` | swarm_orchestration | `/data/data/com.termux/files/home/swarm-orchestrator.skill` |
+| 2 | `swarm-orchestrator` | swarm_orchestration | `~/.agents/swarm-orchestrator` |
+| 2 | `swarm-config.json` | swarm_orchestration | `~/.agents/swarm-orchestrator/orchestration/swarm-config.json` |
+| 2 | `swarm-orchestrator.skill` | swarm_orchestration | `~/swarm-orchestrator.skill` |
 | 2 | `income_summary.json` | passive_income_pipeline | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/Mrs-Higgins-Saas/MrsHiggins_Unified/income_summary.json` |
 | 2 | `scout.py` | scout_engine | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/Mrs-Higgins-Saas/MrsHiggins_Unified/scout.py` |
 | 2 | `scout_leads.json` | scout_engine | `/storage/ED7B-AD5A/r26/Mrs-Higgins-SaaS/saas_packages/scout_leads.json` |
